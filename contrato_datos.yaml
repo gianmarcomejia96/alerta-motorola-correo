@@ -1,0 +1,100 @@
+# CONTRATO DE DATOS — Alerta Motorola
+# Fuente unica de verdad: el pipeline valida cada archivo contra este contrato
+# antes de convertirlo a parquet. Si un archivo no cumple, se rechaza con el detalle del error.
+#
+# Estructura de la carpeta que entrega la operacion:
+#   entrada/
+#     diario/AAAA-MM-DD/   sell_out.xlsx|csv   workday.xlsx|csv
+#     mensual/AAAA-MM/     cuotas.xlsx|csv     mensual.xlsx|csv
+#     maestros/            promotores.xlsx|csv tiendas.xlsx|csv   (se reemplazan cuando cambian)
+#
+# Capas del pipeline:
+#   entrada (Excel/CSV de la operacion) -> data/silver/<tabla>/ (parquet particionado) -> calculo -> WhatsApp
+
+version: 1
+formatos_aceptados: [xlsx, csv]
+encoding_csv: utf-8
+fecha_formato: "AAAA-MM-DD o fecha de Excel"
+
+tablas:
+
+  sell_out:
+    prioridad: obligatoria
+    frecuencia: diaria
+    ruta: entrada/diario/{fecha}/sell_out
+    grano: 1 fila por fecha + tienda + promotor + modelo
+    particion_parquet: fecha
+    columnas:
+      fecha:        {tipo: date,    requerido: true}
+      id_tienda:    {tipo: string,  requerido: true,  referencia: tiendas.id_tienda}
+      id_promotor:  {tipo: string,  requerido: false, referencia: promotores.id_promotor, nota: "vacio en filas de competencia"}
+      marca:        {tipo: string,  requerido: true,  ejemplo: Motorola}
+      modelo:       {tipo: string,  requerido: true,  nota: "nombre exacto; los Motorola deben existir en config/modelos"}
+      unidades:     {tipo: int,     requerido: true,  min: 0}
+      monto_soles:  {tipo: decimal, requerido: true,  min: 0, nota: "para el share"}
+
+  workday:
+    prioridad: complementaria
+    frecuencia: diaria
+    ruta: entrada/diario/{fecha}/workday
+    grano: 1 fila por fecha + promotor
+    particion_parquet: fecha
+    columnas:
+      fecha:           {tipo: date,   requerido: true}
+      id_promotor:     {tipo: string, requerido: true, referencia: promotores.id_promotor}
+      hora_programada: {tipo: time,   requerido: true, ejemplo: "10:00"}
+      hora_marcacion:  {tipo: time,   requerido: false, nota: "vacio = no marco"}
+
+  cuotas:
+    prioridad: obligatoria
+    frecuencia: mensual
+    ruta: entrada/mensual/{mes}/cuotas
+    grano: 1 fila por promotor + mes + segmento
+    particion_parquet: mes
+    columnas:
+      id_promotor:     {tipo: string, requerido: true, referencia: promotores.id_promotor}
+      mes:             {tipo: date,   requerido: true, nota: "primer dia del mes"}
+      codigo_segmento: {tipo: string, requerido: true, valores: [g06_g17, g47, g67_g77, edge70f, edge70plus]}
+      cuota_unidades:  {tipo: int,    requerido: true, min: 0}
+
+  mensual:
+    prioridad: complementaria
+    frecuencia: mensual
+    ruta: entrada/mensual/{mes}/mensual
+    grano: 1 fila por promotor + mes
+    particion_parquet: mes
+    columnas:
+      id_promotor:          {tipo: string,  requerido: true, referencia: promotores.id_promotor}
+      mes:                  {tipo: date,    requerido: true}
+      posicion_tienda:      {tipo: int,     requerido: false, min: 1}
+      nota_training:        {tipo: decimal, requerido: false, min: 0, max: 20}
+      incidencias_mototalk: {tipo: int,     requerido: false, min: 0}
+      memorandums:          {tipo: int,     requerido: false, min: 0}
+
+  promotores:
+    prioridad: obligatoria
+    frecuencia: cuando cambie (altas/bajas)
+    ruta: entrada/maestros/promotores
+    grano: 1 fila por promotor
+    clave: id_promotor
+    columnas:
+      id_promotor:    {tipo: string,  requerido: true, unico: true}
+      nombre:         {tipo: string,  requerido: true}
+      telefono:       {tipo: string,  requerido: true, patron: "^519\\d{8}$"}
+      id_tienda:      {tipo: string,  requerido: true, referencia: tiendas.id_tienda}
+      cobertura:      {tipo: string,  requerido: true, valores: ["FIJA", "ROTATIVA"]}
+      variable_soles: {tipo: decimal, requerido: true, min: 0}
+      activo:         {tipo: string,  requerido: true, valores: ["SI", "NO"]}
+
+  tiendas:
+    prioridad: complementaria
+    frecuencia: una vez
+    ruta: entrada/maestros/tiendas
+    grano: 1 fila por tienda
+    clave: id_tienda
+    columnas:
+      id_tienda:     {tipo: string, requerido: true, unico: true}
+      cadena:        {tipo: string, requerido: true}
+      nombre_tienda: {tipo: string, requerido: false}
+
+# Configuracion que mantiene GM (no la entrega la operacion): config/parametros.yaml, config/segmentos.csv, config/modelos.csv

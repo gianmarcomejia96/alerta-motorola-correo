@@ -1,0 +1,25 @@
+name: Preparar runner
+description: Python, driver ODBC 18 (Fabric DW), dependencias y la rama nube-estado en estado/ (fuentes, data y salida de la nube).
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+        cache: pip
+    - name: Driver ODBC 18 para SQL Server
+      shell: bash
+      run: |
+        curl -sSL https://packages.microsoft.com/keys/microsoft.asc | sudo tee /etc/apt/trusted.gpg.d/microsoft.asc >/dev/null
+        curl -sSL "https://packages.microsoft.com/config/ubuntu/$(lsb_release -rs)/prod.list" | sudo tee /etc/apt/sources.list.d/mssql-release.list >/dev/null
+        sudo apt-get update -qq
+        sudo ACCEPT_EULA=Y apt-get install -y -qq msodbcsql18 unixodbc-dev >/dev/null
+    - name: Dependencias
+      shell: bash
+      run: pip install -q -r requirements.txt
+    - name: Estado de la nube (rama nube-estado -> estado/)
+      uses: actions/checkout@v4
+      with:
+        ref: nube-estado
+        path: estado
+        fetch-depth: 1

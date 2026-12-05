@@ -1,0 +1,97 @@
+# MAPEO DE FUENTES -> CONTRATO (pipeline puente). Copiar como config/mapeo_fuentes.yaml y ajustar a las fuentes reales.
+# Cada entrada de "fuentes" describe UN tipo de archivo de la operacion y a que tabla del contrato va.
+# Varias fuentes pueden ir a la misma tabla (p. ej. sell out de dos cadenas): se juntan.
+#
+# Claves (todas opcionales salvo nombre, archivo, tabla):
+#   archivo          patron del nombre, relativo a la carpeta de fuentes ("ventas_*.xlsx" toma todos los que coincidan)
+#   hoja             nombre o numero de hoja (por defecto la primera)
+#   fila_encabezado  fila donde estan los titulos (1 = primera)
+#   separador / encoding / decimal   para CSV o numeros con coma decimal (decimal: ",")
+#   columnas         columna_del_contrato: "Titulo en la fuente"   |   columna: "=valor fijo"
+#   unpivot          columnas por segmento -> una fila por segmento (cuotas "anchas")
+#   valores          reemplazos por columna (p. ej. marca MOTOROLA -> Motorola)
+#   equivalencias    traducir una llave con otro archivo (p. ej. DNI -> id_promotor)
+#   modelos          "normalizar": 'MOTOROLA MOTO G47 128GB' -> 'Moto G47' (solo filas de marca Motorola)
+#   formato_fecha    p. ej. "%d/%m/%Y" (por defecto se detecta, dia primero)
+#   filtro           condicion para quedarse con filas (sintaxis pandas): "unidades > 0"
+#   agrupar          por: [columnas], primera: [columnas] (minimo), suma: [columnas]
+
+fuentes:
+
+  - nombre: ventas_cadena
+    archivo: "ventas*.xlsx"
+    hoja: Detalle
+    tabla: sell_out
+    columnas:
+      fecha: Fecha Venta
+      id_tienda: Cod Tienda
+      id_promotor: DNI Vendedor
+      marca: Marca
+      modelo: Producto
+      unidades: Cant
+      monto_soles: Venta S/
+    valores:
+      marca: {MOTOROLA: Motorola, MOTO: Motorola}
+    equivalencias:
+      id_promotor: {archivo: "equivalencias.xlsx", hoja: promotores, desde: DNI, hacia: id_promotor}
+    modelos: normalizar
+    formato_fecha: "%d/%m/%Y"
+    filtro: "unidades > 0"
+
+  - nombre: cuotas_mes
+    archivo: "cuotas*.xlsx"
+    tabla: cuotas
+    unpivot:
+      id: [Codigo]
+      columnas: {"G06-G17": g06_g17, "G47": g47, "G67-G77": g67_g77, "EDGE 70 FUSION": edge70f, "EDGE 70+": edge70plus}
+      variable: codigo_segmento
+      valor: cuota_unidades
+    columnas:
+      id_promotor: Codigo
+      mes: "=2026-10-01"
+
+  - nombre: reloj_marcador
+    archivo: "asistencia*.csv"
+    separador: ";"
+    tabla: workday
+    columnas:
+      fecha: Fecha
+      id_promotor: DNI
+      hora_programada: Horario
+      hora_marcacion: Marca
+    equivalencias:
+      id_promotor: {archivo: "equivalencias.xlsx", hoja: promotores, desde: DNI, hacia: id_promotor}
+    agrupar: {por: [fecha, id_promotor, hora_programada], primera: [hora_marcacion]}   # entrada = primera marca del dia
+
+  - nombre: maestro_promotores
+    archivo: "promotores*.xlsx"
+    tabla: promotores
+    columnas:
+      id_promotor: Codigo
+      nombre: Apellidos y Nombres
+      telefono: Celular
+      id_tienda: Tienda
+      cobertura: Cobertura
+      variable_soles: Variable
+      activo: Estado
+    valores:
+      activo: {ACTIVO: "SI", CESADO: "NO"}   # comillas: sin ellas YAML lee NO como falso
+
+  - nombre: maestro_tiendas
+    archivo: "tiendas*.xlsx"
+    tabla: tiendas
+    columnas:
+      id_tienda: Codigo Tienda
+      cadena: Cadena
+      nombre_tienda: Nombre
+
+  - nombre: resultados_mes
+    archivo: "mensual*.xlsx"
+    tabla: mensual
+    columnas:
+      id_promotor: Codigo
+      mes: Mes
+      posicion_tienda: Posicion
+      nota_training: Nota
+      incidencias_mototalk: MotoTalk
+      memorandums: Memos

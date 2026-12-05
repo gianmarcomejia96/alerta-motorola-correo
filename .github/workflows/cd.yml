@@ -1,0 +1,36 @@
+name: CD
+
+# Entrega continua: cada merge a main (producción) vuelve a probar, empaqueta el código y, con un tag vX.Y.Z,
+# publica un Release versionado. El paquete se instala en el equipo de operación (ver docs/DESARROLLO.md).
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  paquete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+      - name: Empaquetar
+        run: |
+          VERSION="${GITHUB_REF_NAME//\//-}"
+          git archive --format=zip -o "alerta-motorola-correo-${VERSION}.zip" HEAD
+          echo "PAQUETE=alerta-motorola-correo-${VERSION}.zip" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paquete
+          path: ${{ env.PAQUETE }}
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" "$PAQUETE" --title "$GITHUB_REF_NAME" --notes-file CHANGELOG.md

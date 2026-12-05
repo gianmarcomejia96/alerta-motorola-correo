@@ -1,0 +1,30 @@
+name: CI
+
+# Integración continua: pruebas en cada push y pull request a las ramas de GitFlow.
+on:
+  push:
+    branches: [main, develop, "feature/**", "release/**", "hotfix/**"]
+  pull_request:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Dependencias
+        run: pip install -r requirements.txt
+      - name: Compilación
+        run: python -m compileall -q alerta $(ls *.py)
+      - name: Pruebas (regla de comisión, cálculo, plantillas, seguridad)
+        run: pytest -q

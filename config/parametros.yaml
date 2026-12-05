@@ -1,0 +1,22 @@
+# Reglas de la Escala Comisionaria Especialistas de Experiencia (set-2026). Mantiene GM.
+marca_propia: Motorola
+umbral_alcance: 0.70      # cuota total y cada segmento (slide 5)
+peso_ventas: 0.85         # slide 2
+comodines:                # solo cobertura FIJA (slide 6): posicion -> foco minimo / resultado de ventas
+  1: {foco_min: 0.80, resultado: 1.20}
+  2: {foco_min: 0.75, resultado: 1.00}
+  3: {foco_min: 0.70, resultado: 0.70}
+training: {peso: 0.15, nota_full: 18, nota_min: 15}   # slide 7
+descuento:                # slide 8: se aplica una sola vez
+  tasa: 0.10
+  tolerancia_min: 10
+  tardanzas: 3
+  mototalk: 3
+  memorandums: 1
+# Dias habiles = lunes a sabado del mes menos los feriados de este archivo (cuota diaria y proyeccion).
+# Si la fecha de corte cae en un anio que no esta en el archivo, el calculo se detiene (no adivina).
+feriados_archivo: config/feriados_peru.json
+# Flujo SEMANAL (20/10/2026): 1 WhatsApp por semana. La semana va de lunes a la fecha de corte (normalmente sabado),
+# recortada al mes en curso porque la cuota es mensual. El acumulado del mes, la proyeccion y la comision no cambian.
+frecuencia: semanal
+desfase_max_dias: 3       # barrera: no envia si el ultimo sell out tiene mas dias que esto (corte sabado -> envio hasta el martes)

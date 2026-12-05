@@ -4,6 +4,9 @@
 > avance del mes, y a supervisores, coordinadores y gerencia con el resumen de su equipo.
 > Los calcula **GitHub Actions** y los envía **Power Automate**, sin servidores propios ni intervención manual.
 
+> **Este repositorio tiene el pipeline completo de correo** (código, workflows, pruebas y datos en la rama `nube-estado`),
+> listo para la migración. **Hoy no ejecuta nada**: los horarios están apagados y no hay secretos. Ver [docs/MIGRACION.md](docs/MIGRACION.md).
+
 ![Estado](https://img.shields.io/badge/estado-en%20producción-00463c)
 ![Versión](https://img.shields.io/badge/versión-v1.1.0-00463c)
 ![Frecuencia](https://img.shields.io/badge/envío-lunes%20a%20sábado%2011%3A00-e6f5c8?labelColor=00463c)
@@ -211,6 +214,6 @@ No hay un paso de despliegue manual: lo que llega a `main` con CI en verde entra
 
 ---
 
-📄 Detalle técnico: [docs/ALERTA_CORREO_NUBE.md](docs/ALERTA_CORREO_NUBE.md) · Flujo de Power Automate: [docs/NUBE_FLOW.md](docs/NUBE_FLOW.md)
+📄 Migración: [docs/MIGRACION.md](docs/MIGRACION.md) · Detalle técnico: [docs/ALERTA_CORREO_NUBE.md](docs/ALERTA_CORREO_NUBE.md) · Flujo de Power Automate: [docs/NUBE_FLOW.md](docs/NUBE_FLOW.md)
 
 **Marco Marketing · Motorola Perú · BI — Gianmarco Mejía**

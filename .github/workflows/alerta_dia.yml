@@ -1,0 +1,55 @@
+name: Alerta - corrida diurna
+
+# 08:00 Lima (13:00 UTC; Lima no cambia de hora), lunes a sabado (regla del usuario 31/10/2026: domingo no): MOTOTALK del DW -> parquet -> calculo -> Control de calidad. No envia nada.
+# Equivale a ALERTA_DIA.bat de la laptop (ver corrida.py). Secretos y variables: nube_secretos.py.
+on:
+  # MIGRACION: disparadores automaticos APAGADOS. Producción sigue en alerta-motorola.
+  # Al migrar, copiar 'schedule' e 'issues' desde docs/MIGRACION.md.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: alerta-estado
+  cancel-in-progress: false
+
+env:
+  NUBE: SI
+  TZ: America/Lima
+  PYTHONIOENCODING: utf-8
+  CORREO_MOTOR: ${{ vars.CORREO_MOTOR || 'flow' }}
+  NUBE_MODO: prueba  # MIGRACION: fijo en prueba hasta el corte
+  RECALCULAR: ${{ github.event_name == 'workflow_dispatch' && 'SI' || 'NO' }}  # 23/11: a mano recalcula aunque el DW no cambie (maqueta nueva)
+  FABRIC_SERVER: ${{ secrets.FABRIC_SERVER }}
+  FABRIC_DATABASE: ${{ secrets.FABRIC_DATABASE }}
+  FABRIC_REFRESH_TOKEN: ${{ secrets.FABRIC_REFRESH_TOKEN }}
+  GRAPH_TENANT_ID: ${{ secrets.GRAPH_TENANT_ID }}
+  GRAPH_CLIENT_ID: ${{ secrets.GRAPH_CLIENT_ID }}
+  GRAPH_CLIENT_SECRET: ${{ secrets.GRAPH_CLIENT_SECRET }}
+  GRAPH_REMITENTE: ${{ secrets.GRAPH_REMITENTE }}
+  GRAPH_REFRESH_TOKEN: ${{ secrets.GRAPH_REFRESH_TOKEN }}
+  FLOW_URL: ${{ secrets.FLOW_URL }}
+  FLOW_REMITENTE: ${{ secrets.FLOW_REMITENTE }}
+  CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
+
+jobs:
+  dia:
+    if: github.event_name != 'issues' || github.event.issue.title == 'disparo:dia'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cerrar el issue del disparador
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }} --comment "Corrida ${{ github.run_id }}" || true
+      - uses: ./.github/actions/preparar
+      - name: Corrida diurna
+        run: python corrida.py dia || { rc=$?; [ "$rc" = "3" ] && echo "sin data nueva" || exit $rc; }
+      - uses: ./.github/actions/guardar-estado
+        if: always()
+        with:
+          mensaje: "corrida diurna"

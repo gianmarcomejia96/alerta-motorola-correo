@@ -1,0 +1,17 @@
+.env
+venv/
+_entrada/
+__pycache__/
+.pytest_cache/
+*.json
+!config/feriados_peru.json
+entrada/
+fuentes/
+mockup/
+data/
+estado/
+~$*
+.env.*
+!.env.example
+
+lanzador/*.exe

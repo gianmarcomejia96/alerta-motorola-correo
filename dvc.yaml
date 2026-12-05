@@ -1,0 +1,26 @@
+# Pipeline reproducible con DVC: `dvc repro` recalcula solo si cambió la entrada o el código; `dvc push` sube los datos
+# versionados al almacén (remote "almacen"). La maqueta vive en data/raw/maqueta.xlsx (fuera de git).
+#   extraer : hoja MOTOTALK <- Data Warehouse de Mototalk (Fabric); deja la copia inmutable data/raw/mototalk.parquet
+#   calcular: maqueta -> hoja CALCULOS + versión parquet de la corrida
+stages:
+  extraer:
+    cmd: python actualizar_mototalk.py --maqueta data/raw/maqueta.xlsx
+    deps:
+      - actualizar_mototalk.py
+      - alerta/fuente_dw.py
+    outs:
+      - data/raw/mototalk.parquet:
+          persist: true
+  calcular:
+    cmd: python main.py --maqueta data/raw/maqueta.xlsx --plantilla avance_acumulado --solo-excel --salida data/salida
+    deps:
+      - data/raw/maqueta.xlsx
+      - data/raw/mototalk.parquet
+      - main.py
+      - alerta/fuente_maqueta.py
+      - alerta/salida_excel.py
+      - alerta/whatsapp.py
+      - mockup.py
+    outs:
+      - data/salida:
+          persist: true

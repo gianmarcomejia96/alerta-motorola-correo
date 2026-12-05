@@ -1,0 +1,6 @@
+codigo,segmento,peso,tope,foco
+g06_g17,G06 a G17,0.1,1.0,NO
+g47,G47,0.2,1.5,SI
+g67_g77,G67 a G77,0.2,1.0,NO
+edge70f,Edge 70 Fusion,0.2,1.5,SI
+edge70plus,Edge 70 o superiores,0.15,1.5,SI

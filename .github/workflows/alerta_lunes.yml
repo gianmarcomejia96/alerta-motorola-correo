@@ -1,0 +1,54 @@
+name: Alerta - lunes
+
+# Lunes 12:00, 14:00, 16:00 y 18:00 Lima (17-23 UTC): resumen ejecutivo y Mototalk vs operador SOLO si hay corte nuevo del
+# operador en la maqueta (envio_lunes.py lleva el registro). Mientras NUBE_MODO=prueba, todo va solo a CORREO_PRUEBA.
+on:
+  # MIGRACION: disparadores automaticos APAGADOS. Producción sigue en alerta-motorola.
+  # Al migrar, copiar 'schedule' e 'issues' desde docs/MIGRACION.md.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alerta-estado
+  cancel-in-progress: false
+
+env:
+  NUBE: SI
+  TZ: America/Lima
+  PYTHONIOENCODING: utf-8
+  CORREO_MOTOR: ${{ vars.CORREO_MOTOR || 'flow' }}
+  NUBE_MODO: prueba  # MIGRACION: fijo en prueba hasta el corte
+  LUNES_EJECUTIVO: ${{ vars.LUNES_EJECUTIVO || 'SI' }}
+  LUNES_MOTOTALK_OPERADOR: ${{ vars.LUNES_MOTOTALK_OPERADOR || 'SI' }}
+  FABRIC_SERVER: ${{ secrets.FABRIC_SERVER }}
+  FABRIC_DATABASE: ${{ secrets.FABRIC_DATABASE }}
+  FABRIC_REFRESH_TOKEN: ${{ secrets.FABRIC_REFRESH_TOKEN }}
+  GRAPH_TENANT_ID: ${{ secrets.GRAPH_TENANT_ID }}
+  GRAPH_CLIENT_ID: ${{ secrets.GRAPH_CLIENT_ID }}
+  GRAPH_CLIENT_SECRET: ${{ secrets.GRAPH_CLIENT_SECRET }}
+  GRAPH_REMITENTE: ${{ secrets.GRAPH_REMITENTE }}
+  GRAPH_REFRESH_TOKEN: ${{ secrets.GRAPH_REFRESH_TOKEN }}
+  FLOW_URL: ${{ secrets.FLOW_URL }}
+  FLOW_REMITENTE: ${{ secrets.FLOW_REMITENTE }}
+  CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
+  CORREO_EJECUTIVO_PARA: ${{ secrets.CORREO_EJECUTIVO_PARA }}
+  CORREO_EJECUTIVO_CC: ${{ secrets.CORREO_EJECUTIVO_CC }}
+  CORREO_UNIDADES_CC: ${{ secrets.CORREO_UNIDADES_CC }}
+
+jobs:
+  lunes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/preparar
+      - name: Envio del lunes
+        run: python corrida.py lunes
+        env:
+          LUNES_FORZAR: ${{ inputs.forzar }}
+      - uses: ./.github/actions/guardar-estado
+        if: always()
+        with:
+          mensaje: "lunes"
