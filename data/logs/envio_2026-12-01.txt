@@ -1,0 +1,409 @@
+
+===== 01/12/2026 01:13 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Mes nuevo 12/2026: el DW aun no tiene dias cerrados.
+Mes del calculo = mes de las CUOTAS de la maqueta (11/2026); 12/2026 entra cuando se peguen sus cuotas.
+Hoy (01/12) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 29/11.
+Jerarquia: 4862 empleados | supervisores: 14 | coordinadores: 6
+DW: 19,310 filas | 01/11/2026 a 29/11/2026 | Ventas Online 17,758 | Retroactivas 455 | empleados 167 | 4s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 29/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+YA SE ENVIO el corte 2026-11-29 (2026-11-30 11:01 codigos [0, 0, 0, 0]): no se repite. Fin.
+fin 01:13 -> codigo 0
+
+===== 01/12/2026 02:15 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Mes nuevo 12/2026: el DW aun no tiene dias cerrados.
+Mes del calculo = mes de las CUOTAS de la maqueta (11/2026); 12/2026 entra cuando se peguen sus cuotas.
+Hoy (01/12) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 30/11.
+Jerarquia: 4864 empleados | supervisores: 14 | coordinadores: 6
+DW: 20,154 filas | 01/11/2026 a 30/11/2026 | Ventas Online 18,464 | Retroactivas 470 | empleados 171 | 6s
+Acumulado: 2026-10, 2026-11 -> mototalk_acumulado.parquet (44,138 filas; solo consulta)
+MOTOTALK actualizada: 20,154 filas en parquet (la hoja no se toca) | respaldo (sin respaldo: la maqueta no se escribe) | copia /home/runner/work/alerta-motorola/alerta-motorola/estado/data/raw/mototalk.parquet
+    -> codigo 0
+[2/3] Calculo
+
+--- main --solo-excel: main.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --plantilla avance_acumulado_v2 --solo-excel --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Corrida 01/12/2026 02:15 | args: --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --plantilla avance_acumulado_v2 --solo-excel --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Prorrateo: 23 promotor(es) con alta en el mes | comision ajustada en S/ 1,127.78
+Maqueta: 171 promotores al 30/11/2026 | fijos con cuota: 166 | sin telefono: 73 | filas de CUOTA sin PDV en el diccionario: 18
+Ventas: CLARO por tienda hasta su ultima fecha reportada (max 15/11), ENTEL por tienda hasta su ultima fecha reportada (max 18/11), MOVISTAR por tienda hasta su ultima fecha reportada (max 08/11), RETAIL por tienda hasta su ultima fecha reportada (max 15/11); Mototalk para lo demas
+QA: DIA_ATIPICO: 7 promotor(es) | DUPLICADO_RETRO_ONLINE: 1 promotor(es) | ENCUESTA_ATIPICA: 8 promotor(es) | FECHA_FUERA_DE_RANGO: 160 promotor(es)
+Control de cobertura: REVISAR | diferencia promotores: 2 | PDV: 19
+Resumen mes acumulado: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Resumen_mes_acumulado.xlsx
+Excel de calculo: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-30.xlsx | listos: 97 de 171
+Version guardada: /home/runner/work/alerta-motorola/alerta-motorola/estado/data/calculos/fecha=2026-11-30/corrida=20261201_021618.parquet
+  NO CRUZA  PDV con ventas y sin cuota: 1175
+  NO CRUZA  VENTA_OPERADOR PDV sin DICCIONARIO PDVS: 796
+  NO CRUZA  VENTA_OPERADOR modelo fuera de SEGMENTOS (accesorio/otra marca): no cuenta: 16
+  NO CRUZA  Producto fuera de SEGMENTOS (cuenta en vendidos, no en grupos): 5
+  NO CRUZA  CUOTA sin PDV en DICCIONARIO PDVS: 1
+    -> codigo 0
+[2b] Control de calidad (Control_calidad.xlsx: variacion, ventas raras, correos, insights; celda OK)
+
+--- control_calidad: control_calidad.py
+Control de calidad: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Control_calidad.xlsx | corte 30/11 vs 29/11 | alertas 34 | correos pendientes 6 | OK=OK
+    -> codigo 0
+[3/3] El envio lo hace 'corrida.py envio' (11:00, lunes a sabado) con esta data, si el candado esta en OK.
+
+--- control_calidad --verificar-ok: control_calidad.py --verificar-ok
+Control de calidad: OK -> el envío sale
+    -> codigo 0
+Remitente: gianmarcom@heymarco.com (cuenta del usuario, Power Automate)
+
+--- main --canal correo: main.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --canal correo --baja /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx --solo-completos --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+aja.xlsx)
+  CESADO TALENT  257754  JIMENEZ IBARCENA DAVID ALFREDO
+  CESADO TALENT  265978  MAMANI LAZARINOS JEANNET VANESSA
+  CESADO TALENT  257492  QUISPE MAMANI ESTEPHANI
+Cesados en Talent: 3 promotores excluidos
+  EXCLUIDO  266323  ESPINOZA MORALES CARLOS BENIGNO  (sin correo en el DW)
+  EXCLUIDO  266324  HINOSTROZA MANUTTUPA ALEX  (sin correo en el DW)
+  EXCLUIDO  231096  ROSALES PEÑA FABIAN NICOLAS  (cuota 0 o PDV sin cruce en CUOTA)
+  EXCLUIDO  40337  VALDEZ AREVALO KEVIN WILIAN  (sin correo en el DW)
+  EXCLUIDO  266318  VALENCIA QUISPE SNEYDER PIERO  (sin correo en el DW)
+  EXCLUIDO  18188  DIAZ CCOSCCO DEREK ANGEL  (fuera de alcance: RESELLER)
+  EXCLUIDO  262420  FARJE LLERENA MIRCELI  (fuera de alcance: RESELLER)
+  EXCLUIDO  264164  SOTO HUASUPOMA CATERINA BELEN  (fuera de alcance: RESELLER)
+Solo completos: 155 promotores
+Seguridad: modo=produccion | max=200 | canal=correo | remitente: gianmarcom@heymarco.com (cuenta del usuario, Power Automate)
+Outlook OK. Enviando 155 correos (Tu avance acumulado al 30/11 - Equipo Marco); registro en /home/runner/work/alerta-motorola/alerta-motorola/estado/data/gold/envios_correo/fecha=2026-11-30/envios.csv
+  OK       rosaalarcon@xper-heymarco.com  
+  OK       danielasal@xper-heymarco.com  
+  OK       german.alvarez@xper-heymarco.com  
+  OK       henry.alvarez@xper-heymarco.com  
+  OK       athina.andia@xper-heymarco.com  
+  OK       fiorella.angeles@xper-heymarco.com  
+  OK       rodolfoa@xper-heymarco.com  
+  OK       cielobgon@xper-heymarco.com  
+  OK       amaliabravo@xper-heymarco.com  
+  OK       elycajusol@xper-heymarco.com  
+  OK       josecalle@xper-heymarco.com  
+  OK       inescdu@xper-heymarco.com  
+  OK       josecva@xper-heymarco.com  
+  OK       pedro.canches@xper-heymarco.com  
+  OK       pedrocarrasco@xper-heymarco.com  
+  OK       rodrigocarrenio@xper-heymarco.com  
+  OK       evelyn.carrion@xper-heymarco.com  
+  OK       adrianacce@xper-heymarco.com  
+  OK       dayannacastillo@xper-heymarco.com  
+  OK       rosy.castillo@xper-heymarco.com  
+  OK       jaime.celedonio@xper-heymarco.com  
+  OK       antonycl@xper-heymarco.com  
+  OK       jennyferchahuara@xper-heymarco.com  
+  OK       dante.changanaqui@xper-heymarco.com  
+  OK       silviachavez@xper-heymarco.com  
+  OK       ronald.chomba@xper-heymarco.com  
+  OK       luiscolchao@xper-heymarco.com  
+  OK       elar.conza@xper-heymarco.com  
+  OK       jorgecalv@xper-heymarco.com  
+  OK       kriss.cordova@xper-heymarco.com  
+  OK       jeancra@xper-heymarco.com  
+  OK       andersson.correa@xper-heymarco.com  
+  OK       myleidi.cruz@xper-heymarco.com  
+  OK       soilac@xper-heymarco.com  
+  OK       pedro.cumpa@xper-heymarco.com  
+  OK       omar.davalos@xper-heymarco.com  
+  OK       amniletdiaz@xper-heymarco.com  
+  OK       danerydiaz@xper-heymarco.com  
+  OK       pedrodiaz@xper-heymarco.com  
+  OK       jefferson.echeverria@xper-heymarco.com  
+  OK       renatoe@xper-heymarco.com  
+  OK       esteban.espichan@xper-heymarco.com  
+  OK       miguel.espinoza@xper-heymarco.com  
+  OK       giancarloespinoza@xper-heymarco.com  
+  OK       jessicaec@xper-heymarco.com  
+  OK       angelicaf@xper-heymarco.com  
+  OK       dianne.fernandez@xper-heymarco.com  
+  OK       adafur@xper-heymarco.com  
+  OK       alvaro.galecio@xper-heymarco.com  
+  OK       abdiel.galvez@xper-heymarco.com  
+  OK       wendygamboa@xper-heymarco.com  
+  OK       bryan.garcia@xper-heymarco.com  
+  OK       maria.gonzales@xper-heymarco.com  
+  OK       nubiagonzales@xper-heymarco.com  
+  OK       mariaguevara@xper-heymarco.com  
+  OK       jeanguillen@xper-heymarco.com  
+  OK       akxel.guillen@xper-heymarco.com  
+  OK       alexisg@xper-heymarco.com  
+  OK       angelgutarra@xper-heymarco.com  
+  OK       ember.gutierrez@xper-heymarco.com  
+  OK       irlandagmamani@xper-heymarco.com  
+  OK       ronaldoh@xper-heymarco.com  
+  OK       eduardoh@xper-heymarco.com  
+  OK       juan.huaman@xper-heymarco.com  
+  OK       jesushv@xper-heymarco.com  
+  OK       marianela.inuma@xper-heymarco.com  
+  OK       adrian.izquierdo@xper-heymarco.com  
+  OK       yairj@xper-heymarco.com  
+  OK       anthonylanda@xper-heymarco.com  
+  OK       mayralv@xper-heymarco.com  
+  OK       ricardol@xper-heymarco.com  
+  OK       laura.lucano@xper-heymarco.com  
+  OK       valery.macalupu@xper-heymarco.com  
+  OK       durvy.machuca@xper-heymarco.com  
+  OK       carlosmc@xper-heymarco.com  
+  OK       jhanetm@xper-heymarco.com  
+  OK       joaquin.mar@xper-heymarco.com  
+  OK       luis.mechan@xper-heymarco.com  
+  OK       erickamelendez@xper-heymarco.com  
+  OK       job.melgar@xper-heymarco.com  
+  OK       eddinson.mendez@xper-heymarco.com  
+  OK       johana.mendoza@xper-heymarco.com  
+  OK       jasmin.monteza@xper-heymarco.com  
+  OK       jorgemt@xper-heymarco.com  
+  OK       geraldinnemoreno@xper-heymarco.com  
+  OK       nattaly.mori@xper-heymarco.com  
+  OK       pedro.mostajo@xper-heymarco.com  
+  OK       hildan@xper-heymarco.com  
+  OK       hans.navarro@xper-heymarco.com  
+  OK       franconavarro@xper-heymarco.com  
+  OK       katherinnca@xper-heymarco.com  
+  OK       franciscon@xper-heymarco.com  
+  OK       johanortega@xper-heymarco.com  
+  OK       jhordyospina@xper-heymarco.com  
+  OK       adrian.panduro@xper-heymarco.com  
+  OK       jazmin.pantoja@xper-heymarco.com  
+  OK       juan.paredes@xper-heymarco.com  
+  OK       pool.pastor@xper-heymarco.com  
+  OK       juvenalpga@xper-heymarco.com  
+  OK       perezc@xper-heymarco.com  
+  OK       lizeth.perez@xper-heymarco.com  
+  OK       mayte.pinedo@xper-heymarco.com  
+  OK       denissepolo@xper-heymarco.com  
+  OK       jonaikerp@xper-heymarco.com  
+  OK       zaidap@xper-heymarco.com  
+  OK       jorge.ponce@xper-heymarco.com  
+  OK       gabriela.portugal@xper-heymarco.com  
+  OK       ricardoqcas@xper-heymarco.com  
+  OK       rey.quiroz@xper-heymarco.com  
+  OK       alejandra.quispe@xper-heymarco.com  
+  OK       henrryr@xper-heymarco.com  
+  OK       alfonsor@xper-heymarco.com  
+  OK       maribel.ripas@xper-heymarco.com  
+  OK       manuel.rivas@xper-heymarco.com  
+  OK       jasonrodriguez@xper-heymarco.com  
+  OK       yordi.rodriguez@xper-heymarco.com  
+  OK       roger.rojas@xper-heymarco.com  
+  OK       carlosrojas@xper-heymarco.com  
+  OK       ingridrrengifo@xper-heymarco.com  
+  OK       deivits.rosales@xper-heymarco.com  
+  OK       aaron.ruiz@xper-heymarco.com  
+  OK       lizrh@xper-heymarco.com  
+  OK       maria.ruiz@xper-heymarco.com  
+  OK       paulasaboya@xper-heymarco.com  
+  OK       elvisszuniga@xper-heymarco.com  
+  OK       angel.salazar@xper-heymarco.com  
+  OK       estefano.salazar@xper-heymarco.com  
+  OK       luis.sanchez@xper-heymarco.com  
+  OK       gustavosgo@xper-heymarco.com  
+  OK       patricia.sarabia@xper-heymarco.com  
+  OK       samantha.ivonne@xper-heymarco.com  
+  OK       migubi.sena@xper-heymarco.com  
+  OK       alicias@xper-heymarco.com  
+  OK       leonardo.solis@xper-heymarco.com  
+  OK       anateran@xper-heymarco.com  
+  OK       kevint@xper-heymarco.com  
+  OK       georgeu@xper-heymarco.com  
+  OK       santiagou@xper-heymarco.com  
+  OK       jhosselin.valderrama@xper-heymarco.com  
+  OK       angel.valentin@xper-heymarco.com  
+  OK       sebastian.valiente@xper-heymarco.com  
+  OK       leyla.valladares@xper-heymarco.com  
+  OK       nicolevalverde@xper-heymarco.com  
+  OK       percy.ventura@xper-heymarco.com  
+  OK       abigail.ventura@xper-heymarco.com  
+  OK       yuryv@xper-heymarco.com  
+  OK       crisman.vilca@xper-heymarco.com  
+  OK       alexandravilchez@xper-heymarco.com  
+  OK       denisse.villegas@xper-heymarco.com  
+  OK       jhoswill.volcan@xper-heymarco.com  
+  OK       liamy@xper-heymarco.com  
+  OK       wilberyupanqui@xper-heymarco.com  
+  OK       charleszama@xper-heymarco.com  
+  OK       peterzambrano@xper-heymarco.com  
+  OK       davidzevallos@xper-heymarco.com  
+
+Listo. OK: 155 | Errores: 0 | Pendientes sin intentar: 0
+[stderr]  serial value 76070873.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1610 is marked as a date but the serial value 72287004.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1611 is marked as a date but the serial value 45811862.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1612 is marked as a date but the serial value 46934360.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1617 is marked as a date but the serial value 71644649.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1618 is marked as a date but the serial value 73553667.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1619 is marked as a date but the serial value 45168478.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1620 is marked as a date but the serial value 74311325.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1621 is marked as a date but the serial value 75530536.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1622 is marked as a date but the serial value 44659640.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1623 is marked as a date but the serial value 43703270.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1624 is marked as a date but the serial value 76135698.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+    -> codigo 0
+
+--- enviar_resumen_equipo: enviar_resumen_equipo.py --enviar --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Calculo: Alerta_calculo_2026-11-30.xlsx | corte 30/11/2026 | resumenes: 19 (14 supervisores, 5 coordinadores) | sin correo: 0 | CC: EBARZOLA@motorola.com
+Textos: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Resumen_equipos_2026-11-30.txt
+Excel: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Resumen_equipos_2026-11-30.xlsx
+  OK  supervisor CASO TAFUR LOURDES BEATRIZ -> lourdesc@xper-heymarco.com
+  OK  supervisor CEVALLOS ZUMARAN PIERO AUGUSTO -> pierocz@xper-heymarco.com
+  OK  supervisor CORTIJO TAPIA CRISTIAN ELOY -> cristianc@heymarco.com
+  OK  supervisor DOMINGUEZ PAULINI RENZO HERBERT -> renzod@xper-heymarco.com
+  OK  supervisor HEREDIA ORTIZ DE VILLATE ALVARO VICENTE -> alvaroho@heymarco.com
+  OK  supervisor LUCAS VELA LAUREN LAVINA -> laurenluc@xper-heymarco.com
+  OK  supervisor MOSCOSO LA ROSA CHRISTIAN SALOMON -> christianm@xper-heymarco.com
+  OK  supervisor NONAJULCA BERNAL DAYANA ARACELY -> dayananb@xper-heymarco.com
+  OK  supervisor ORDINOLA CORDOVA MANUEL HUMBERTO -> mahuelo@xper-heymarco.com
+  OK  supervisor RAMOS SUAREZ GERMAN PAUL -> german.ramos@heymarco.com
+  OK  supervisor SEQUERA PEREZ JORDAN JESUS -> jordans@xper-heymarco.com
+  OK  supervisor SILVA PALOMINO DIANA MARISOL -> dianaspa@xper-heymarco.com
+  OK  supervisor VARGAS VILLAGOMEZ SANDRA ZELENA -> sandravv@xper-heymarco.com
+  OK  supervisor YACILA RANILLA ANGEL GUSTAVO -> angelyacila@xper-heymarco.com
+  OK  coordinador ENCISO ENRIQUEZ OSCAR ANGELO -> oscare@heymarco.com cc EBARZOLA@motorola.com
+  OK  coordinador GUERRERO PERALES PEPE ANTONIO -> pepeg@heymarco.com cc EBARZOLA@motorola.com
+  OK  coordinador MAYTA BARRAGAN ELIZABETH ANDREA -> elizabethm@heymarco.com cc EBARZOLA@motorola.com
+  OK  coordinador MIRANDA BOGADO ROCIO NAZARENA -> rociom@heymarco.com cc EBARZOLA@motorola.com
+  OK  coordinador SAAVEDRA SAMANIEGO LUZ MARLENNY -> luzs@heymarco.com cc EBARZOLA@motorola.com
+Registro: /home/runner/work/alerta-motorola/alerta-motorola/estado/data/logs/envios_resumen_2026-11-30.csv
+Enviados: 19 de 19
+    -> codigo 0
+
+--- resumen_coordinador_supervisor: resumen_coordinador_supervisor.py --enviar --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Resumen por Coordinador al 30/11
+
+                    Coordinador  Promotores  Cuota  Vendido Avance  Cuota Premium  Vendido Premium Avance Premium  Cuota Ultra Premium  Vendido Ultra Premium Avance Ultra
+Mayta Barragan Elizabeth Andrea          34   8496     6456    76%           1527             1657           109%                  116                     65          56%
+Saavedra Samaniego Luz Marlenny          28   7161     6431    90%           1993             1512            76%                  128                     10           8%
+   Enciso Enriquez Oscar Angelo          39   5577     3815    68%            981              625            64%                   32                      9          28%
+  Guerrero Perales Pepe Antonio          32   4496     3553    79%            960              882            92%                   19                      2          11%
+  Miranda Bogado Rocio Nazarena          33   4719     3350    71%           1016              704            69%                   50                     31          62%
+                          TOTAL         166  30449    23605    78%           6477             5380            83%                  345                    117          34%
+Enviado a claudioct@heymarco.com (cc EBARZOLA@motorola.com; petercue@heymarco.com; gianmarcom@heymarco.com): OK
+[stderr] /home/runner/work/alerta-motorola/alerta-motorola/resumen_coordinador_supervisor.py:33: Pandas4Warning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. The existing dtype int64 cannot hold the value being set, so the result has dtype object. Cast the object to object before this operation to retain the current behavior.
+  tot["responsable"] = "TOTAL"
+/home/runner/work/alerta-motorola/alerta-motorola/resumen_coordinador_supervisor.py:33: Pandas4Warning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. The existing dtype int64 cannot hold the value being set, so the result has dtype object. Cast the object to object before this operation to retain the current behavior.
+  tot["responsable"] = "TOTAL"
+    -> codigo 0
+
+--- resumen_envio (al usuario): resumen_envio.py --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Marcha blanca - corte 30/11/2026 - 01/12 02:26
+
+PROMOTORES (171 en el calculo)
+- Enviados: 155
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 4
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 5
+- Listos pero aun no enviados: 7
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 19
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Espinoza Morales Carlos Benigno | TOTTUS MEGAPLAZA
+- Hinostroza Manuttupa Alex | PLAZA VEA PUENTE PIEDRA
+- Valdez Arevalo Kevin Wilian | HIRAOKA SAN JUAN DE LURIGANCHO
+- Valencia Quispe Sneyder Piero | NEXXO REAL PLAZA JULIACA MOVISTAR
+
+Listos pero aun no enviados:
+- Aguilar Sosa Yojanna Ivonne
+- Cordova Lerzundi Juan Alberto
+- Jimenez Ibarcena David Alfredo
+- Mamani Lazarinos Jeannet Vanessa
+- Polanco Atamacio Juan Anthony
+- Quispe Mamani Estephani
+- Rojas Jimenez Nick Brayan
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 8 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor NO ESTA EN LA LISTA: 2
+- promotor NO MARCA EN MOTOTALK: 2
+- promotor REBOTADO: 1
+- promotor TIENDA SIN CUOTA: 3
+
+Equipo Marco
+Control de calidad: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Control_calidad.xlsx | corte 30/11 vs 29/11 | alertas 34 | correos pendientes 8 | OK=OK
+
+Resumen enviado a gianmarcom@heymarco.com: OK
+[stderr]  serial value 76070873.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1610 is marked as a date but the serial value 72287004.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1611 is marked as a date but the serial value 45811862.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1612 is marked as a date but the serial value 46934360.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1617 is marked as a date but the serial value 71644649.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1618 is marked as a date but the serial value 73553667.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1619 is marked as a date but the serial value 45168478.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1620 is marked as a date but the serial value 74311325.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1621 is marked as a date but the serial value 75530536.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1622 is marked as a date but the serial value 44659640.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1623 is marked as a date but the serial value 43703270.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:223: UserWarning: Cell C1624 is marked as a date but the serial value 76135698.0 is outside the limits for dates. The cell will be treated as an error.
+  warn(msg)
+    -> codigo 0
+fin 02:26 -> codigo 0
+
+===== 01/12/2026 10:50 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Mes nuevo 12/2026: el DW aun no tiene dias cerrados.
+Mes del calculo = mes de las CUOTAS de la maqueta (11/2026); 12/2026 entra cuando se peguen sus cuotas.
+Hoy (01/12) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 30/11.
+Jerarquia: 4864 empleados | supervisores: 14 | coordinadores: 6
+DW: 20,154 filas | 01/11/2026 a 30/11/2026 | Ventas Online 18,464 | Retroactivas 470 | empleados 171 | 5s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 30/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+YA SE ENVIO el corte 2026-11-30 (2026-12-01 02:26 codigos [0, 0, 0, 0]): no se repite. Fin.
+fin 10:50 -> codigo 0

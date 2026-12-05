@@ -1,0 +1,155 @@
+
+===== 16/11/2026 19:46 corrida.py lunes | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+
+--- envio_lunes: envio_lunes.py
+
+===== 16/11/2026 19:46 envio del lunes  =====
+Corte del operador en la maqueta: 31/10/2026
+Ultimo envio del lunes: corte 25/10/2026
+Calculo: Alerta_calculo_2026-11-15.xlsx | corte operador 31/10/2026 -> SE ENVIA
+
+=== Variacion vs calculo anterior: comparar_calculos.py --antes /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-13.xlsx --despues /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-15.xlsx
+ un dia vs 2.5 por dia
+  PANTOJA ESCALANTE JAZMIN GUADALU    +7 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +7 unidades en un dia vs 2.9 por dia
+  LUCANO ESCOBEDO LAURA LIZZET       +16 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +16 unidades en un dia vs 5.8 por dia
+  GUILLEN RAMIREZ AKXEL CHANO         +7 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +7 unidades en un dia vs 2.2 por dia
+  MENDEZ BARQUERO EDDINSON CLARK     +14 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +14 unidades en un dia vs 3.8 por dia
+  FERNANDEZ RAMIREZ DIANNE DJERKZA   +19 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +19 unidades en un dia vs 1.3 por dia | CAMBIA la cobertura (tiendas asignadas)
+  RUIZ MENDEZ MARIA DE LOS ANGELES    +8 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +8 unidades en un dia vs 1.5 por dia
+  VENTURA SILVA ABIGAIL RUTH          +5 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +5 unidades en un dia vs 1.7 por dia
+  GALVEZ MEJIA ABDEL ETIE             +8 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +8 unidades en un dia vs 2.9 por dia
+  MOSTAJO TORREBLANCA PEDRO ANTHON    +8 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +8 unidades en un dia vs 2.6 por dia
+  CASTILLO RETO ROSY JUZETTY          +8 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +8 unidades en un dia vs 2.2 por dia
+  MORI OYOLA NATTALY DENISS          +12 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +12 unidades en un dia vs 1.9 por dia
+  GUTARRA CHACON ANGEL SEBASTIAN J    +9 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +9 unidades en un dia vs 3.6 por dia
+  ESPINOZA GUTIERREZ MIGUEL ANGEL     +9 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +9 unidades en un dia vs 2.8 por dia
+  VOLCAN BELIZARIO JHOSWILL JOSE     +18 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +18 unidades en un dia vs 4.1 por dia
+  VALDERRAMA VASQUEZ JHOSSELIN BRI    +8 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +8 unidades en un dia vs 0.5 por dia
+  GUTIERREZ ROJAS EMBER EDUARDO      +17 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +17 unidades en un dia vs 0.9 por dia
+  SARABIA LOPEZ PATRICIA MILAGROS     +9 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +9 unidades en un dia vs 3.6 por dia
+  VALENTIN REYES ANGEL DANIEL        +18 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +18 unidades en un dia vs 2.1 por dia
+  VALIENTE REFULIO SEBASTIAN DYLAN    +5 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +5 unidades en un dia vs 0.6 por dia
+  ROSALES GÓMEZ DEIVITS ALEXIS       +16 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +16 unidades en un dia vs 0.1 por dia | CAMBIA la cobertura (tiendas asignadas)
+  LLAJARUNA VALVERDE MAYRA ADYANI    +15 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +15 unidades en un dia vs 3.5 por dia
+  ESQUIVEL CHAMACHE JESSICA JACKEL    +7 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +7 unidades en un dia vs 1.7 por dia
+  CORDOVA RAMOS JEAN PIERRE          +60 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +60 unidades en un dia vs 20.2 por dia
+  VILCA TUMAYLLA CRISMAN ELMER        +6 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +6 unidades en un dia vs 0.5 por dia
+  JIMENEZ RUESTA YAIR FERNANDO       +12 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +12 unidades en un dia vs 1.9 por dia
+  NAVARRO PURIZAGA FRANCO JESUS      +16 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +16 unidades en un dia vs 6.6 por dia
+  RIOS AVECILLAS ALFONSO MARTIN      +11 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +11 unidades en un dia vs 3.3 por dia
+  POLANCO ATAMACIO JUAN ANTHONY      +23 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +23 unidades en un dia vs 7.5 por dia
+  DIAZ RODRIGUEZ PEDRO LADISLAO      +26 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +26 unidades en un dia vs 5.1 por dia
+  FURLONG DE LA CRUZ ADA FRANCHESC    +6 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +6 unidades en un dia vs 1.1 por dia
+  ZAMBRANO LUCAR PETER JHON           +8 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +8 unidades en un dia vs 3.5 por dia
+
+Las personas que mas varian (comision):
+                         nombre  tipo  vendidos_pdv_antes  vendidos_pdv_despues  comision_acum_antes  comision_acum_despues  var_comision_acum  var_%_comision                                                                                                                           por_que
+SALAZAR TITO ESTEFANO SEBASTIAN  FIJO                   1                     4                 0.00                 100.00             100.00             NaN cruza el 70% general (25.0% -> 100.0%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): G67 - G MAX | +3 unidades
+      CARREÑO RAEZ RODRIGO SAID  FIJO                 246                   252                50.00                 122.22              72.22           144.4                                                         grupos que empiezan a pagar (llegan al 70%): EDGE 70 FUSION | +6 unidades
+      CELI LEYVA ANTONY ENRIQUE  FIJO                 414                   427               214.74                 273.38              58.64            27.3                                                              grupos que empiezan a pagar (llegan al 70%): EDGE 70+ | +13 unidades
+     CAJUSOL CHINGAY ELY MISAEL  FIJO                 109                   118               384.48                 416.33              31.85             8.3                                                                                                                       +9 unidades
+         PASTOR PAZ POOL EMILIO CROSS                  45                    58                 8.85                  14.53               5.68            64.2                                                                                                                      +13 unidades
+    AGUILAR SOSA YOJANNA IVONNE CROSS                  72                    79                26.64                  27.11               0.47             1.8                                                                                                                       +7 unidades
+
+  -> codigo 0
+
+=== Resumen ejecutivo (Nico, Claudio): resumen_ejecutivo.py --enviar --calculo /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-15.xlsx
+Avance Motorola al 15/11
+Total equipos: 11,578 de 29,952 (39%)
+Premium: 2,232 de 6,388 (35%)
+Ultra Premium: 26 de 349 (7%)
+Comisión acumulada de octubre al 15/11: S/ 1,535
+150 promotores con cuota.
+
+Equipo Marco
+Enviado a nicolasi@heymarco.com; claudioct@heymarco.com (cc petercue@heymarco.com; Geraldinem@heymarco.com; gianninass@heymarco.com): OK 
+
+  -> codigo 0
+
+=== Reporte Mototalk vs operador: reporte_mototalk_vs_operador.py
+Reporte: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Mototalk_vs_operador_2026-10-30.xlsx | corte 30/10/2026 | DATOS: 40,937 filas
+Solo tiendas con promotor:
+operador  tiendas  operador_A  mototalk_B    dif  dif_%
+   CLARO       96      4372.0      3846.0 -526.0  -12.0
+   ENTEL       45      5006.0      4670.0 -336.0   -6.7
+MOVISTAR       42      2020.0      1706.0 -314.0  -15.5
+  RETAIL       50      4387.0      4906.0  519.0   11.8
+Tiendas con promotor con mas diferencia:
+operador                            tienda  operador_A  mototalk_B   dif
+  RETAIL           PLAZA VEA CENTRO CIVICO        42.0       447.0 405.0
+  RETAIL                  TOTTUS MEGAPLAZA       159.0       333.0 174.0
+  RETAIL                   PLAZA VEA COMAS       104.0       223.0 119.0
+  RETAIL          RIPLEY MALL AVENTURA SJL        82.0       159.0  77.0
+  RETAIL    HIRAOKA SAN JUAN DE LURIGANCHO       106.0        34.0 -72.0
+  RETAIL                HIRAOKA MIRAFLORES       127.0       192.0  65.0
+MOVISTAR NEXXO OPEN PLAZA ANGAMOS MOVISTAR        67.0         8.0 -59.0
+MOVISTAR   SALESLAND MALL DEL SUR MOVISTAR       118.0        75.0 -43.0
+  RETAIL           PLAZA VEA INDEPENDENCIA        89.0        46.0 -43.0
+MOVISTAR   NEXXO PLAZA LIMA NORTE MOVISTAR       159.0       117.0 -42.0
+  RETAIL     PLAZA VEA REAL PLAZA CHICLAYO        97.0        56.0 -41.0
+   CLARO     DELIMA MALL PLAZA COMAS CLARO        58.0        19.0 -39.0
+
+  -> codigo 0
+
+=== Correo Mototalk vs operador (INTERNO, al usuario): correo_mototalk_vs_operador.py --interno
+Operador  Tiendas  Operador (A)  Mototalk (B)  Diferencia B-A  Dif %
+   CLARO       96          4372          3846            -526  -12.0
+   ENTEL       45          5006          4670            -336   -6.7
+MOVISTAR       42          2020          1706            -314  -15.5
+  RETAIL       50          4387          4906             519   11.8
+   TOTAL      233         15785         15128            -657   -4.2
+
+       Semana  Operador (A)  Mototalk (B)  Diferencia B-A  Dif %
+28/09 a 04/10          2078          1781            -297  -14.3
+05/10 a 11/10          3513          3354            -159   -4.5
+12/10 a 18/10          3721          3690             -31   -0.8
+19/10 a 25/10          3551          3679             128    3.6
+26/10 a 01/11          2922          2624            -298  -10.2
+
+                      Promotor Operador                            Tienda  Operador tienda (A)  Mototalk del promotor (B)  Diferencia B-A
+      Pomiano Ayala Zaida Jade   RETAIL          RIPLEY MALL AVENTURA SJL                   82                        159              77
+              Cedano Rios Andy   RETAIL    HIRAOKA SAN JUAN DE LURIGANCHO                  106                         34             -72
+Santander Godoy Gustavo Moises   RETAIL                HIRAOKA MIRAFLORES                  127                        192              65
+     Rojas Jimenez Nick Brayan MOVISTAR NEXXO OPEN PLAZA ANGAMOS MOVISTAR                   67                          8             -59
+      Alarcon Condori Rosa Liz MOVISTAR   NEXXO PLAZA LIMA NORTE MOVISTAR                  159                        117             -42
+   Chomba Zamora Ronald Andres    CLARO  MAHADI MEGAPLAZA CAJAMARCA CLARO                   43                          4             -39
+ Polanco Atamacio Juan Anthony   RETAIL               TOTTUS MALL DEL SUR                   79                         40             -39
+      Real Campas Oscar Danilo MOVISTAR  SALESLAND CENTRO CIVICO MOVISTAR                   54                         15             -39
+      Culqui Occ Soila Jheseña    CLARO        DELIMA PUENTE PIEDRA CLARO                   82                         45             -37
+    Castillo Reto Rosy Juzetty    ENTEL        TPF REAL PLAZA PIURA ENTEL                   89                         54             -35
+       Vasquez Barboza Adriana    CLARO     PLAZA VEA REAL PLAZA HUANCAYO                   36                          3             -33
+   Aguilar Sosa Yojanna Ivonne MOVISTAR           PLAZA VEA PUENTE PIEDRA                   40                          7             -33
+
+Operador                          Tienda                                                                   Promotores  Operador (A)  Mototalk todos (B)  Diferencia B-A
+  RETAIL         PLAZA VEA CENTRO CIVICO               Castillo Chanta Lilian Maryorit, Cordova Lerzundi Juan Alberto            42                 447             405
+  RETAIL                TOTTUS MEGAPLAZA                     Navarro Purizaga Franco Jesus, Rojas Jimenez Nick Brayan           159                 333             174
+  RETAIL                 PLAZA VEA COMAS                 Castillo Quezada Dayanna Isabel, Sanchez Lazarte Luis Carlos           104                 223             119
+MOVISTAR SALESLAND MALL DEL SUR MOVISTAR                Ponce Lostaunau Estefanny Brisset, Rivas Viena Manuel Antonio           118                  75             -43
+  RETAIL         PLAZA VEA INDEPENDENCIA                 Castillo Quezada Dayanna Isabel, Sanchez Lazarte Luis Carlos            89                  46             -43
+  RETAIL   PLAZA VEA REAL PLAZA CHICLAYO                         Bravo Samame Amalia Melina, Mechan Perez Luis Adrian            97                  56             -41
+   CLARO   DELIMA MALL PLAZA COMAS CLARO                       Cornejo Ruiz Victor Manuel, Ventura Silva Abigail Ruth            58                  19             -39
+   ENTEL  ISLA REAL PLAZA HUANCAYO ENTEL Caceres Obando Marx Roy, Cordova Larrea Kriss Favio, Vasquez Barboza Adriana            42                  11             -31
+
+ENVIADO a gianmarcom@heymarco.com cc jeanhe@heymarco.com; Geraldinem@heymarco.com | log /home/runner/work/alerta-motorola/alerta-motorola/estado/data/logs/envios_varios_2026-11-16.csv
+
+  -> codigo 0
+
+Limpieza: 0 archivos viejos borrados
+
+Resultado: OK | variacion=0, ejecutivo=0, mototalk_operador=0
+
+===== 16/11/2026 19:46 envio del lunes  =====
+Corte del operador en la maqueta: 31/10/2026
+Ultimo envio del lunes: corte 25/10/2026
+Calculo: Alerta_calculo_2026-11-15.xlsx | corte operador 31/10/2026 -> SE ENVIA
+
+Resultado: OK | variacion=0, ejecutivo=0, mototalk_operador=0
+    -> codigo 0
+fin 19:47 -> codigo 0

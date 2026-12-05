@@ -1,0 +1,66 @@
+
+===== 06/11/2026 07:50 corrida.py dia | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Acumulado: 2026-10, 2026-11 -> mototalk_acumulado.parquet (26,821 filas; solo consulta)
+Mes nuevo 11/2026 BAJADO APARTE (no entra al calculo): 2,837 filas hasta el 05/11 -> mototalk_2026-11.parquet
+Mes del calculo = mes de las CUOTAS de la maqueta (10/2026); 11/2026 entra cuando se peguen sus cuotas.
+Hoy (01/11) aun no esta cerrado en el DW (87 encuestas): se toma hasta el 31/10.
+Jerarquia: 4839 empleados | supervisores: 14 | coordinadores: 6
+DW: 23,984 filas | 01/10/2026 a 31/10/2026 | Ventas Online 16,015 | Retroactivas 526 | empleados 160 | 6s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 31/10/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+fin 07:50 -> codigo 3
+
+===== 06/11/2026 14:23 corrida.py dia | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Acumulado: 2026-10, 2026-11 -> mototalk_acumulado.parquet (26,821 filas; solo consulta)
+Mes nuevo 11/2026 BAJADO APARTE (no entra al calculo): 2,837 filas hasta el 05/11 -> mototalk_2026-11.parquet
+Mes del calculo = mes de las CUOTAS de la maqueta (10/2026); 11/2026 entra cuando se peguen sus cuotas.
+Hoy (01/11) aun no esta cerrado en el DW (87 encuestas): se toma hasta el 31/10.
+Jerarquia: 4839 empleados | supervisores: 14 | coordinadores: 6
+DW: 23,984 filas | 01/10/2026 a 31/10/2026 | Ventas Online 16,015 | Retroactivas 526 | empleados 160 | 6s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 31/10/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+fin 14:23 -> codigo 3
+
+===== 06/11/2026 15:06 corrida.py dia | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Acumulado: 2026-10, 2026-11 -> mototalk_acumulado.parquet (26,821 filas; solo consulta)
+Mes nuevo 11/2026 BAJADO APARTE (no entra al calculo): 2,837 filas hasta el 05/11 -> mototalk_2026-11.parquet
+Mes del calculo = mes de las CUOTAS de la maqueta (10/2026); 11/2026 entra cuando se peguen sus cuotas.
+Hoy (01/11) aun no esta cerrado en el DW (87 encuestas): se toma hasta el 31/10.
+Jerarquia: 4839 empleados | supervisores: 14 | coordinadores: 6
+DW: 23,984 filas | 01/10/2026 a 31/10/2026 | Ventas Online 16,015 | Retroactivas 526 | empleados 160 | 4s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 31/10/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+fin 15:06 -> codigo 3

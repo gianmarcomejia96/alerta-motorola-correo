@@ -1,0 +1,182 @@
+Marcha blanca - corte 30/10/2026 - 31/10 14:51
+
+PROMOTORES (160 en el calculo)
+- Enviados: 0
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 15
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 3
+- Listos pero aun no enviados: 142
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 0
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Ascencio Dinamaque Mayra Mirella | TPF REAL PLAZA CHICLAYO ENTEL
+- Callata Mamani Mary Carmen Del Pilar | NEXXO REAL PLAZA JULIACA MOVISTAR
+- Conza Alagon Elar Fernando | TPF REAL PLAZA CUSCO ENTEL
+- Cordova Larrea Kriss Favio | TPF HUANCAYO GIRALDEZ ENTEL
+- Cordova Lerzundi Juan Alberto | PLAZA VEA CENTRO CIVICO
+- Espinoza Gutiérrez Miguel Angel | DELIMA MALL DEL SUR CLARO
+- Inuma Coral Marienela Elina | TPF SAN JUAN DE LURIGANCHO ENTEL
+- Mechan Perez Luis Adrian | PLAZA VEA REAL PLAZA CHICLAYO
+- Real Campas Oscar Danilo | SALESLAND CENTRO CIVICO MOVISTAR
+- Rivas Viena Manuel Antonio | SALESLAND MALL DEL SUR MOVISTAR
+- Ruiz Castro Aaron Eleazar | PLAZA VEA VENTANILLA
+- Sanchez Lazarte Luis Carlos | PLAZA VEA COMAS
+- Vasquez Reyes Jeancarlos | TPF REAL PLAZA CHICLAYO ENTEL
+- Villegas Contreras Denisse | TPF REAL PLAZA HUANCAYO ENTEL
+- Volcan Belizario Jhoswill Jose | FALABELLA MALL DEL SUR
+
+Listos pero aun no enviados:
+- Aguilar Trelles Brayan Nilson
+- Alarcon Condori Rosa Liz
+- Alva Saldaña Daniel Alberto
+- Alvarez Galvez German Branny
+- Angeles Samillan Fiorella
+- Atarama Curo Rodolfo Omar
+- Bernilla Gonzales Cielo Soledad
+- Bravo Samame Amalia Melina
+- Caceres Obando Marx Roy
+- Cajusol Chingay Ely Misael
+- Calle Mejia Jose Ricardo
+- Camones Duran Ines
+- Campos Vargas Jose Fabricio
+- Cardenas Alarcon Din Sthuwart
+- Carrasco Silva Pedro Edder
+- Carreño Raez Rodrigo Said
+- Carzola Cerna Adriana Sofia
+- Castillo Quezada Dayanna Isabel
+- Cedano Rios Andy
+- Celi Leyva Antony Enrique
+- Chahuara Cabrera Jennyfer Nayhely
+- Changanaqui Huaman Dante Sebastian
+- Chavez Herrera Silvia Janeth
+- Chomba Zamora Ronald Andres
+- Colchao Loayza Luis Smit
+- Cordova Alva Jorge Godofredo
+- Cordova Ramos Jean Pierre
+- Cornejo Castro Jean Pierre
+- Cruz Gonzales Myleydi Alicia
+- Culqui Occ Soila Jheseña
+- Diaz Lopez Amnilet Paola
+- Diaz Reyes Danery Shirley
+- Diaz Rodriguez Pedro Ladislao
+- Echevarria Rojas Jefferson Yerkov
+- Espinoza Malca Giancarlo Webster
+- Esquivel Chamache Jessica Jackelinee
+- Fernandez Angelica
+- Flores Nifla Jose
+- Furlong De La Cruz Ada Franchesca
+- Galecio Sauñe Alvaro Sebastian
+- Gamboa Campos Wendy Betsabel
+- Garcia Llacsahuache Bryan Max
+- Gonzalez Infante Nubia Bernaibeth De Los Angele
+- Guevara Neyra Maria Andrea
+- Guillen Mora Jean Carlos
+- Guillen Ramirez Akxel Chano
+- Guillen Ramirez Alexis Kalin
+- Gutarra Chacon Angel Sebastian Jose
+- Guzman Mamani Irlanda Trinidad
+- Hidalgo Coronado Ronaldo Eduardo
+- Holguin Plaza Eduardo Edmundo
+- Huaman Recalde Juan Alexander
+- Huayanca Venegas Jesus Alejandro
+- Jimenez Ibarcena David Alfredo
+- Jimenez Ruesta Yair Fernando
+- Landa Acevedo Anthony
+- Llajaruna Valverde Mayra Adyani
+- Lozano Vargas Ricardo Heiner
+- Maldonado Cabosmalon Carlos Daniel
+- Mamani Yagua Jhanet
+- Melendez Correa Ericka Camilla
+- Morante Tineo Jorge Luis
+- Moreno Medina Geraldinne Maribel
+- Mori Oyola Nattaly Deniss
+- Navarro Broncano Hilda Reyna Paola
+- Navarro Purizaga Franco Jesus
+- Neyra Castro Katherin Del Pilar
+- Nuñez Leyva Francisco De Javier
+- Ortega Villanueva Johan Alfret
+- Ospina Pahuacho Jhordy Smitt
+- Paredes Ramirez Juan Jose
+- Pazos Garcia Juvenal
+- Perez Infantes Carlos Gabriel
+- Polanco Atamacio Juan Anthony
+- Polo Gonzales De Laguna Denisse Yadira
+- Poma Gamion Jonaiker Williams
+- Pomiano Ayala Zaida Jade
+- Portugal Illanes Gabriela Cristal
+- Quezada Casana Ricardo Luis
+- Quispe Mamani Estephani
+- Ramos Pachao Henrry
+- Rios Avecillas Alfonso Martin
+- Rodriguez Negron Jason Jianpierre
+- Rodriguez Ramos Yordi Josue
+- Rodriguez Yupanqui Sergio Renato
+- Rojas Montes Carlos Eduardo
+- Rojas Rengifo Ingrid Estefania
+- Rosales Peña Fabian Nicolas
+- Ruiz Hidalgo Liz Iris
+- Saboya Flores Paula Nedy
+- Salas Tellez Carmen Debora
+- Salas Zuñiga Elvis Guillermo
+- Salazar Pasapera Angel Guiliano
+- Santander Godoy Gustavo Moises
+- Silva Jara Alicia Rosmery
+- Teran Solano Ana Milagros
+- Ticlla Colunche Christian Giancarlo
+- Uceda Yovera George Alexander
+- Urrutia Buitron Santiago Miguel
+- Valverde Torres Nicole Alexandra
+- Vilca Copa Yury Lucia
+- Vilchez Alvarado Alexandra Marcela
+- Yarnold Espinoza Liam Stephen
+- Yupanqui Cardenas Wilber
+- Zamata Checya Charles Bruce
+- Zambrano Lucar Peter Jhon
+- Zevallos Huaynarupay David Nery
+- Aguilar Silva Angelica Esperanza
+- Aguilar Sosa Yojanna Ivonne
+- Andia Apaico Athina Shakira
+- Bellota Goyzueta Ruben Alberto
+- Canches Briceño Pedro Jorge
+- Castillo Chanta Lilian Maryorit
+- Castillo Reto Rosy Juzetty
+- Cornejo Ruiz Victor Manuel
+- Cumpa Garcia Pedro Martin
+- Delgado Delgado Gerson Samuel
+- Egusquiza Del Busto Renato Augusto
+- Fernandez Ramirez Dianne Djerkzabeth
+- Galvez Mejia Abdel Etie
+- Huari Argote Jhon Cristhian
+- La Femina Canchari Jennifer Abigail
+- Limas Manani Alex Ronald
+- Lucano Escobedo Laura Lizzet
+- Machuca Villalobos Durvy Yocandi
+- Mendez Barquero Eddinson Clark
+- Mostajo Torreblanca Pedro Anthony
+- Pantoja Escalante Jazmin Guadalupe
+- Pinedo Sinti Mayte Del Pilar
+- Ponce Jesus Jorge Emilio
+- Ponce Lostaunau Estefanny Brisset
+- Quispe Millio Alejandra Luz
+- Rojas Bereche Roger Alberto
+- Rojas Jimenez Nick Brayan
+- Roldan Castillo Enrique Franklin
+- Ruiz Mendez Maria De Los Angeles
+- Salazar Tito Estefano Sebastian
+- Toledo Montero Kevin Steven
+- Valladares Vargas Leyla Veronica
+- Velasquez Taipe Oswaldo Johao Antonio
+- Ventura Quispe Percy Rolando
+- Ventura Silva Abigail Ruth
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 44 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor REBOTADO: 29
+- promotor SIN CORREO EN EL DW: 15
+
+Equipo Marco

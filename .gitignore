@@ -1,0 +1,5 @@
+~$*
+*.tmp.xlsx
+*.sync.tmp
+data/raw/mototalk_historial/
+data/logs/corriendo.lock

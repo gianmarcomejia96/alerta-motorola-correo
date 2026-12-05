@@ -1,0 +1,161 @@
+
+===== 23/11/2026 14:09 corrida.py lunes | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+
+--- envio_lunes: envio_lunes.py
+
+===== 23/11/2026 14:09 envio del lunes  =====
+Corte del operador en la maqueta: 18/11/2026
+Ultimo envio del lunes: corte 31/10/2026
+Calculo: Alerta_calculo_2026-11-22.xlsx | corte operador 18/11/2026 -> SE ENVIA
+
+=== Variacion vs calculo anterior: comparar_calculos.py --antes /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-20.xlsx --despues /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-22.xlsx
+S/     +0.00 | MAS DEL DOBLE de su ritmo: +14 unidades en un dia vs 6.2 por dia
+  FURLONG DE LA CRUZ ADA FRANCHESC    +5 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +5 unidades en un dia vs 1.4 por dia
+  ZAMBRANO LUCAR PETER JHON          +19 u  S/     +0.00 | MAS DEL DOBLE de su ritmo: +19 unidades en un dia vs 3.2 por dia
+
+Las personas que mas varian (comision):
+                          nombre  tipo  vendidos_pdv_antes  vendidos_pdv_despues  comision_acum_antes  comision_acum_despues  var_comision_acum  var_%_comision                                                                                                                                                                                         por_que
+        PEREZ PEREZ KAREN LIZETH CROSS               324.0                   308               933.90                   0.00            -933.90          -100.0                                      escala: S/ 2,700 -> S/ 2,500 (escala ENTEL 250-289 | ponderado por cuota en 3 PDV) | grupos que dejan de pagar: G06 - G17, G47, G67 - G MAX | -16 unidades
+     CAMPOS VARGAS JOSE FABRICIO  HALF               399.0                   363               818.96                   0.00            -818.96          -100.0                                      escala: S/ 2,700 -> S/ 2,500 (escala ENTEL 250-289 | ponderado por cuota en 2 PDV) | grupos que dejan de pagar: G06 - G17, G47, G67 - G MAX | -36 unidades
+HUAYANCA VENEGAS JESUS ALEJANDRO  FIJO               128.0                   140                 0.00                 706.36             706.36             NaN                                  cruza el 70% general (66.3% -> 72.5%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): EDGE 70 FUSION, EDGE 70+, G06 - G17, G47 | +12 unidades
+      CAJUSOL CHINGAY ELY MISAEL  FIJO               132.0                    63               485.29                   0.00            -485.29          -100.0                                     cae bajo el 70% general (116.8% -> 55.8%): deja de cobrar | grupos que dejan de pagar: EDGE 70 FUSION, EDGE 70+, G06 - G17, G47, G67 - G MAX | -69 unidades
+        COLCHAO LOAYZA LUIS SMIT  DUAL               196.0                   221                 0.00                 450.00             450.00             NaN         escala: S/ 1,950 -> S/ 2,250 (escala ENTEL 215-249) | cruza el 70% general (66.7% -> 75.2%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): G67 - G MAX | +25 unidades
+  ORTEGA VILLANUEVA JOHAN ALFRET  DUAL               196.0                   221                 0.00                 450.00             450.00             NaN         escala: S/ 1,950 -> S/ 2,250 (escala ENTEL 215-249) | cruza el 70% general (66.7% -> 75.2%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): G67 - G MAX | +25 unidades
+ESPINOZA MALCA GIANCARLO WEBSTER  FIJO               170.0                   185               483.32                 914.34             431.02            89.2                                                                   escala: S/ 1,600 -> S/ 1,950 (escala ENTEL 180-214) | grupos que empiezan a pagar (llegan al 70%): G67 - G MAX | +15 unidades
+    GUILLEN RAMIREZ ALEXIS KALIN  FIJO               170.0                   185               483.32                 914.34             431.02            89.2                                                                   escala: S/ 1,600 -> S/ 1,950 (escala ENTEL 180-214) | grupos que empiezan a pagar (llegan al 70%): G67 - G MAX | +15 unidades
+      CORDOVA LARREA KRISS FAVIO  FIJO                81.0                    68               413.25                   0.00            -413.25          -100.0      escala: S/ 900 -> S/ 500 (escala ENTEL 0-74) | cae bajo el 70% general (82.7% -> 69.4%): deja de cobrar | grupos que dejan de pagar: EDGE 70 FUSION, G06 - G17, G67 - G MAX | -13 unidades
+     ROSALES PEÑA FABIAN NICOLAS  FIJO                79.0                    28               400.00                   0.00            -400.00          -100.0                                               cae bajo el 70% general (179.5% -> 63.6%): deja de cobrar | grupos que dejan de pagar: EDGE 70 FUSION, G06 - G17, G47, G67 - G MAX | -51 unidades
+     CANCHES BRICEÑO PEDRO JORGE  FIJO                97.0                   113                 0.00                 390.62             390.62             NaN escala: S/ 900 -> S/ 1,250 (escala ENTEL 110-144) | cruza el 70% general (63.4% -> 73.9%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): EDGE 70+, G67 - G MAX | +16 unidades
+       RUIZ CASTRO AARON ELEAZAR  FIJO                21.0                    26                 0.00                 350.00             350.00             NaN                                           cruza el 70% general (65.6% -> 81.2%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): EDGE 70 FUSION, G47, G67 - G MAX | +5 unidades
+       PAREDES RAMIREZ JUAN JOSE  FIJO                68.0                    80                 0.00                 299.95             299.95             NaN       escala: S/ 500 -> S/ 700 (escala MOVISTAR 70-89) | cruza el 70% general (63.0% -> 74.1%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): G47, G67 - G MAX | +12 unidades
+ ESPINOZA GUTIERREZ MIGUEL ANGEL  FIJO                59.0                    63                 0.00                 283.33             283.33             NaN                                                        cruza el 70% general (65.6% -> 70.0%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): EDGE 70 FUSION, G47 | +4 unidades
+   CORDOVA LERZUNDI JUAN ALBERTO  FIJO                50.0                   367                 0.00                 282.14             282.14             NaN                                          cruza el 70% general (14.4% -> 105.5%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): EDGE 70 FUSION, G06 - G17, G47 | +317 unidades
+
+  -> codigo 0
+
+=== Resumen ejecutivo (Nico, Claudio): resumen_ejecutivo.py --enviar --calculo /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-22.xlsx
+Avance Motorola al 22/11
+Total equipos: 16,708 de 30,172 (55%)
+Premium: 3,757 de 6,329 (59%)
+Ultra Premium: 45 de 333 (14%)
+Comisión acumulada de octubre al 22/11: S/ 9,442
+160 promotores con cuota.
+
+Equipo Marco
+Enviado a nicolasi@heymarco.com; claudioct@heymarco.com (cc petercue@heymarco.com; Geraldinem@heymarco.com; gianninass@heymarco.com): OK 
+
+  -> codigo 0
+
+=== Reporte Mototalk vs operador: reporte_mototalk_vs_operador.py
+Reporte: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Mototalk_vs_operador_2026-10-30.xlsx | corte 30/10/2026 | DATOS: 50,900 filas
+Solo tiendas con promotor:
+operador  tiendas  operador_A  mototalk_B     dif  dif_%
+   CLARO       96      6004.0      3925.0 -2079.0  -34.6
+   ENTEL       45      8023.0      4680.0 -3343.0  -41.7
+MOVISTAR       42      2607.0      1712.0  -895.0  -34.3
+  RETAIL       50      8957.0      4907.0 -4050.0  -45.2
+Tiendas con promotor con mas diferencia:
+operador                        tienda  operador_A  mototalk_B    dif
+  RETAIL      PLAZA VEA REAL PLAZA PRO       641.0       196.0 -445.0
+  RETAIL            HIRAOKA SAN MIGUEL       448.0       106.0 -342.0
+   ENTEL    TPF PLAZA LIMA NORTE ENTEL       642.0       408.0 -234.0
+   ENTEL        TPF MALL DEL SUR ENTEL       546.0       318.0 -228.0
+  RETAIL PLAZA VEA REAL PLAZA CHICLAYO       265.0        56.0 -209.0
+  RETAIL           PLAZA VEA CHACARERO       272.0        74.0 -198.0
+  RETAIL    PLAZA VEA REAL PLAZA PIURA       239.0        51.0 -188.0
+   ENTEL    TPF PLAZA SAN MIGUEL ENTEL       427.0       253.0 -174.0
+  RETAIL   PLAZA VEA MALL AVENTURA SJL       271.0       105.0 -166.0
+   ENTEL    TPF MALL PLAZA COMAS ENTEL       356.0       195.0 -161.0
+   ENTEL TPF MALL PLAZA TRUJILLO ENTEL       381.0       220.0 -161.0
+   ENTEL           TPF MEGAPLAZA ENTEL       409.0       254.0 -155.0
+
+  -> codigo 0
+
+=== Correo Mototalk vs operador (INTERNO, al usuario): correo_mototalk_vs_operador.py --interno
+Operador  Tiendas  Operador (A)  Mototalk (B)  Diferencia B-A  Dif %
+   CLARO       96          6004          3925           -2079  -34.6
+   ENTEL       45          8023          4680           -3343  -41.7
+MOVISTAR       42          2607          1712            -895  -34.3
+  RETAIL       50          8957          4907           -4050  -45.2
+   TOTAL      233         25591         15224          -10367  -40.5
+
+       Semana  Operador (A)  Mototalk (B)  Diferencia B-A  Dif %
+28/09 a 04/10          2078        1781.0          -297.0  -14.3
+05/10 a 11/10          3513        3354.0          -159.0   -4.5
+12/10 a 18/10          3721        3698.0           -23.0   -0.6
+19/10 a 25/10          3551        3686.0           135.0    3.8
+26/10 a 01/11          3400        2705.0          -695.0  -20.4
+02/11 a 08/11          5912           0.0         -5912.0 -100.0
+09/11 a 15/11          2957           0.0         -2957.0 -100.0
+16/11 a 22/11           459           0.0          -459.0 -100.0
+
+                          Promotor Operador                         Tienda  Operador tienda (A)  Mototalk del promotor (B)  Diferencia B-A
+         Celi Leyva Antony Enrique   RETAIL       PLAZA VEA REAL PLAZA PRO                  641                        196            -445
+         Carreño Raez Rodrigo Said   RETAIL             HIRAOKA SAN MIGUEL                  448                        106            -342
+     Uceda Yovera George Alexander   RETAIL            PLAZA VEA CHACARERO                  272                         74            -198
+         Atarama Curo Rodolfo Omar   RETAIL     PLAZA VEA REAL PLAZA PIURA                  239                         51            -188
+                Camones Duran Ines   RETAIL    PLAZA VEA MALL AVENTURA SJL                  271                        105            -166
+    Jimenez Ibarcena David Alfredo    ENTEL  TPF MALL PLAZA TRUJILLO ENTEL                  381                        220            -161
+                  Cedano Rios Andy   RETAIL HIRAOKA SAN JUAN DE LURIGANCHO                  188                         34            -154
+           Quispe Mamani Estephani   RETAIL     PLAZA VEA REAL PLAZA CUSCO                  220                         75            -145
+  Huayanca Venegas Jesus Alejandro    ENTEL                  TPF ICA ENTEL                  307                        174            -133
+      Cruz Gonzales Myleydi Alicia    ENTEL             TPF CHIMBOTE ENTEL                  298                        169            -129
+Maldonado Cabosmalon Carlos Daniel   RETAIL     TOTTUS MALL PLAZA TRUJILLO                  252                        123            -129
+     Poma Gamion Jonaiker Williams   RETAIL  PLAZA VEA REAL PLAZA HUANCAYO                  281                        155            -126
+
+Operador                        Tienda                                                                                                             Promotores  Operador (A)  Mototalk todos (B)  Diferencia B-A
+   ENTEL    TPF PLAZA LIMA NORTE ENTEL                                                            Guillen Ramirez Alexis Kalin, Yarnold Espinoza Liam Stephen           642                 408            -234
+   ENTEL        TPF MALL DEL SUR ENTEL                                                       Campos Vargas Jose Fabricio, Ticlla Colunche Christian Giancarlo           546                 318            -228
+  RETAIL PLAZA VEA REAL PLAZA CHICLAYO                                                                   Bravo Samame Amalia Melina, Mechan Perez Luis Adrian           265                  56            -209
+   ENTEL    TPF PLAZA SAN MIGUEL ENTEL                                                               Colchao Loayza Luis Smit, Ortega Villanueva Johan Alfret           427                 253            -174
+   ENTEL    TPF MALL PLAZA COMAS ENTEL                           Carrasco Silva Pedro Edder, Espinoza Malca Giancarlo Webster, Guzman Mamani Irlanda Trinidad           356                 195            -161
+   ENTEL           TPF MEGAPLAZA ENTEL Carrasco Silva Pedro Edder, Cordova Ramos Jean Pierre, Espinoza Malca Giancarlo Webster, Yarnold Espinoza Liam Stephen           409                 254            -155
+   ENTEL   TPF MALL AVENTURA SJL ENTEL                                                             Calle Mejia Jose Ricardo, Valladares Vargas Leyla Veronica           437                 284            -153
+  RETAIL       PLAZA VEA INDEPENDENCIA                                                           Castillo Quezada Dayanna Isabel, Sanchez Lazarte Luis Carlos           186                  46            -140
+
+ENVIADO a gianmarcom@heymarco.com cc jeanhe@heymarco.com; Geraldinem@heymarco.com | log /home/runner/work/alerta-motorola/alerta-motorola/estado/data/logs/envios_varios_2026-11-23.csv
+
+  -> codigo 0
+
+Limpieza: 0 archivos viejos borrados
+
+Resultado: OK | variacion=0, ejecutivo=0, mototalk_operador=0
+
+===== 23/11/2026 14:09 envio del lunes  =====
+Corte del operador en la maqueta: 18/11/2026
+Ultimo envio del lunes: corte 31/10/2026
+Calculo: Alerta_calculo_2026-11-22.xlsx | corte operador 18/11/2026 -> SE ENVIA
+
+Resultado: OK | variacion=0, ejecutivo=0, mototalk_operador=0
+    -> codigo 0
+fin 14:09 -> codigo 0
+
+===== 23/11/2026 23:16 corrida.py lunes | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+
+--- envio_lunes: envio_lunes.py
+
+===== 23/11/2026 23:16 envio del lunes  =====
+Corte del operador en la maqueta: 18/11/2026
+Ultimo envio del lunes: corte 18/11/2026
+SIN CORTE NUEVO DEL OPERADOR: no se envia nada. La tarea vuelve a mirar en 2 horas (hasta las 18:00).
+
+===== 23/11/2026 23:16 envio del lunes  =====
+Corte del operador en la maqueta: 18/11/2026
+Ultimo envio del lunes: corte 18/11/2026
+SIN CORTE NUEVO DEL OPERADOR: no se envia nada. La tarea vuelve a mirar en 2 horas (hasta las 18:00).
+    -> codigo 3
+fin 23:16 -> codigo 0

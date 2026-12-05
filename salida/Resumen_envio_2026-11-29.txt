@@ -1,0 +1,35 @@
+Marcha blanca - corte 29/11/2026 - 30/11 11:01
+
+PROMOTORES (167 en el calculo)
+- Enviados: 156
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 3
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 2
+- Listos pero aun no enviados: 6
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 18
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Jimenez Ibarcena David Alfredo | TPF MALL PLAZA TRUJILLO ENTEL
+- Valdez Arevalo Kevin Wilian | HIRAOKA SAN JUAN DE LURIGANCHO
+- Valencia Quispe Sneyder Piero | NEXXO REAL PLAZA JULIACA MOVISTAR
+
+Listos pero aun no enviados:
+- Aguilar Sosa Yojanna Ivonne
+- Cordova Lerzundi Juan Alberto
+- Mamani Lazarinos Jeannet Vanessa
+- Polanco Atamacio Juan Anthony
+- Quispe Mamani Estephani
+- Rojas Jimenez Nick Brayan
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 6 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor NO ESTA EN LA LISTA: 1
+- promotor NO MARCA EN MOTOTALK: 4
+- promotor REBOTADO: 1
+
+Equipo Marco

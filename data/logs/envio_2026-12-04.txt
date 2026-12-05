@@ -1,0 +1,72 @@
+
+===== 04/12/2026 10:51 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Acumulado: 2026-10, 2026-11, 2026-12 -> mototalk_acumulado.parquet (45,860 filas; solo consulta)
+Mes nuevo 12/2026 BAJADO APARTE (no entra al calculo): 1,722 filas hasta el 03/12 -> mototalk_2026-12.parquet
+Mes del calculo = mes de las CUOTAS de la maqueta (11/2026); 12/2026 entra cuando se peguen sus cuotas.
+Hoy (01/12) aun no esta cerrado en el DW (177 encuestas): se toma hasta el 30/11.
+Jerarquia: 4866 empleados | supervisores: 14 | coordinadores: 6
+DW: 20,154 filas | 01/11/2026 a 30/11/2026 | Ventas Online 18,464 | Retroactivas 470 | empleados 171 | 4s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 30/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+YA SE ENVIO el corte 2026-11-30 (2026-12-01 02:26 codigos [0, 0, 0, 0]): no se repite. Fin.
+fin 10:51 -> codigo 0
+
+===== 04/12/2026 17:46 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Acumulado: 2026-10, 2026-11, 2026-12 -> mototalk_acumulado.parquet (45,860 filas; solo consulta)
+Mes nuevo 12/2026 BAJADO APARTE (no entra al calculo): 1,722 filas hasta el 03/12 -> mototalk_2026-12.parquet
+Mes del calculo = mes de las CUOTAS de la maqueta (11/2026); 12/2026 entra cuando se peguen sus cuotas.
+Hoy (01/12) aun no esta cerrado en el DW (177 encuestas): se toma hasta el 30/11.
+Jerarquia: 4866 empleados | supervisores: 14 | coordinadores: 6
+DW: 20,154 filas | 01/11/2026 a 30/11/2026 | Ventas Online 18,464 | Retroactivas 470 | empleados 171 | 5s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 30/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+YA SE ENVIO el corte 2026-11-30 (2026-12-01 02:26 codigos [0, 0, 0, 0]): no se repite. Fin.
+fin 17:46 -> codigo 0
+
+===== 04/12/2026 18:30 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Acumulado: 2026-10, 2026-11, 2026-12 -> mototalk_acumulado.parquet (45,860 filas; solo consulta)
+Mes nuevo 12/2026 BAJADO APARTE (no entra al calculo): 1,722 filas hasta el 03/12 -> mototalk_2026-12.parquet
+Mes del calculo = mes de las CUOTAS de la maqueta (11/2026); 12/2026 entra cuando se peguen sus cuotas.
+Hoy (01/12) aun no esta cerrado en el DW (177 encuestas): se toma hasta el 30/11.
+Jerarquia: 4866 empleados | supervisores: 14 | coordinadores: 6
+DW: 20,154 filas | 01/11/2026 a 30/11/2026 | Ventas Online 18,464 | Retroactivas 470 | empleados 171 | 4s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 30/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+YA SE ENVIO el corte 2026-11-30 (2026-12-01 02:26 codigos [0, 0, 0, 0]): no se repite. Fin.
+fin 18:30 -> codigo 0

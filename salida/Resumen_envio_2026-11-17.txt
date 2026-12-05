@@ -1,0 +1,33 @@
+Marcha blanca - corte 17/11/2026 - 18/11 11:01
+
+PROMOTORES (158 en el calculo)
+- Enviados: 143
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 10
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 5
+- Listos pero aun no enviados: 0
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 18
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Cordova Lerzundi Juan Alberto | PLAZA VEA CENTRO CIVICO
+- Espichan Rojas Esteban Augusto | CAC PLAZA LIMA SUR CLARO
+- Mamani Lazarinos Jeannet Vanessa | NEXXO REAL PLAZA JULIACA MOVISTAR
+- Mar Quintanilla Joaquin Sebastian | CAC REAL PLAZA CUSCO CLARO
+- Mendoza Aliaga Johana Paola | TOTTUS MALL PLAZA TRUJILLO
+- Navarro Mayorga Hans Daniel | PLAZA VEA AREQUIPA LA MARINA
+- Pastor Paz Pool Emilio | TOTTUS MALL AVENTURA PORONGOCHE
+- Rosales Gómez Deivits Alexis | PLAZA VEA REAL PLAZA HUANCAYO
+- Sedano Chiroque Samantha Ivonne | SIC AYACUCHO JR ASAMBLEA MOVISTAR
+- Solis Castello Leonardo | SIC REAL PLAZA HUANUCO MOVISTAR
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 15 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor REBOTADO: 6
+- promotor SIN CORREO EN EL DW: 9
+
+Equipo Marco

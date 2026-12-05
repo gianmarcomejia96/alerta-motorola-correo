@@ -1,0 +1,38 @@
+Marcha blanca - corte 31/10/2026 - 02/11 12:44
+
+PROMOTORES (160 en el calculo)
+- Enviados: 142
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 15
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 3
+- Listos pero aun no enviados: 0
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 18
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Ascencio Dinamaque Mayra Mirella | TPF REAL PLAZA CHICLAYO ENTEL
+- Callata Mamani Mary Carmen Del Pilar | NEXXO REAL PLAZA JULIACA MOVISTAR
+- Conza Alagon Elar Fernando | TPF REAL PLAZA CUSCO ENTEL
+- Cordova Larrea Kriss Favio | TPF HUANCAYO GIRALDEZ ENTEL
+- Cordova Lerzundi Juan Alberto | PLAZA VEA CENTRO CIVICO
+- Espinoza Gutiérrez Miguel Angel | DELIMA MALL DEL SUR CLARO
+- Inuma Coral Marienela Elina | TPF SAN JUAN DE LURIGANCHO ENTEL
+- Mechan Perez Luis Adrian | PLAZA VEA REAL PLAZA CHICLAYO
+- Real Campas Oscar Danilo | SALESLAND CENTRO CIVICO MOVISTAR
+- Rivas Viena Manuel Antonio | SALESLAND MALL DEL SUR MOVISTAR
+- Ruiz Castro Aaron Eleazar | PLAZA VEA VENTANILLA
+- Sanchez Lazarte Luis Carlos | PLAZA VEA COMAS
+- Vasquez Reyes Jeancarlos | TPF REAL PLAZA CHICLAYO ENTEL
+- Villegas Contreras Denisse | TPF REAL PLAZA HUANCAYO ENTEL
+- Volcan Belizario Jhoswill Jose | FALABELLA MALL DEL SUR
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 44 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor REBOTADO: 29
+- promotor SIN CORREO EN EL DW: 15
+
+Equipo Marco

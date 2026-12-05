@@ -1,0 +1,31 @@
+Marcha blanca - corte 26/11/2026 - 27/11 11:00
+
+PROMOTORES (163 en el calculo)
+- Enviados: 154
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 3
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 2
+- Listos pero aun no enviados: 4
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 18
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Cordova Lerzundi Juan Alberto | PLAZA VEA CENTRO CIVICO
+- Jimenez Ibarcena David Alfredo | TPF MALL PLAZA TRUJILLO ENTEL
+- Polanco Atamacio Juan Anthony | TOTTUS MALL DEL SUR
+
+Listos pero aun no enviados:
+- Aguilar Sosa Yojanna Ivonne
+- Mamani Lazarinos Jeannet Vanessa
+- Quispe Mamani Estephani
+- Rojas Jimenez Nick Brayan
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 6 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor NO MARCA EN MOTOTALK: 6
+
+Equipo Marco

@@ -1,0 +1,48 @@
+Marcha blanca - corte 16/11/2026 - 17/11 10:59
+
+PROMOTORES (157 en el calculo)
+- Enviados: 128
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 25
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 4
+- Listos pero aun no enviados: 0
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 18
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Alvarez Zapana Henry Manuel | TPF PANORAMICO AREQUIPA ENTEL
+- Carrion Ponte Evelyn Brigitte | SIC MALL PLAZA COMAS MOVISTAR
+- Celedonio Diaz Jaime Julian | TOTTUS REAL PLAZA PURUCHUCO
+- Cordova Alva Jorge Godofredo | OECHSLE MALL DEL SUR
+- Correa Chumacero Andersson Freed | FALABELLA REAL PLAZA CHICLAYO
+- Gonzales Rondinel Maria Fernanda | SIC REAL PLAZA PURUCHUCO MOVISTAR
+- Gutierrez Rojas Ember Eduardo | CAC PLAZA LIMA NORTE CLARO
+- Macalupu Baila Valery Nicole | DELIMA MALL PLAZA COMAS CLARO
+- Mamani Lazarinos Jeannet Vanessa | NEXXO REAL PLAZA JULIACA MOVISTAR
+- Mar Quintanilla Joaquin Sebastian | CAC REAL PLAZA CUSCO CLARO
+- Mendoza Aliaga Johana Paola | TOTTUS MALL PLAZA TRUJILLO
+- Monteza Sanchez Jasmin Suhely | TPF REAL PLAZA JULIACA ENTEL
+- Navarro Mayorga Hans Daniel | TOTTUS MALL AVENTURA PORONGOCHE
+- Panduro Lopez Adrian Marcelo | CISESAC IQUITOS JR ARICA MOVISTAR
+- Pastor Paz Pool Emilio | TOTTUS MALL AVENTURA PORONGOCHE
+- Perez Perez Karen Lizeth | TPF MALL DEL SUR ENTEL
+- Rosales Gómez Deivits Alexis | PLAZA VEA REAL PLAZA HUANCAYO
+- Sarabia Lopez Patricia Milagros | FALABELLA PLAZA SAN MIGUEL
+- Sedano Chiroque Samantha Ivonne | SIC AYACUCHO JR ASAMBLEA MOVISTAR
+- Seña Chura Migubi | NEXXO AREQUIPA LOS ARCES MOVISTAR
+- Solis Castello Leonardo | SIC REAL PLAZA HUANUCO MOVISTAR
+- Valderrama Vasquez Jhosselin Briggiet | MACGA MALL PLAZA TRUJILLO MOVISTAR
+- Valentin Reyes Angel Daniel | OECHSLE PLAZA LIMA NORTE
+- Valiente Refulio Sebastian Dylan | OECHSLE CENTRO CIVICO
+- Vilca Tumaylla Crisman Elmer | TPF REAL PLAZA SANTA CLARA ENTEL
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 37 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor REBOTADO: 15
+- promotor SIN CORREO EN EL DW: 22
+
+Equipo Marco

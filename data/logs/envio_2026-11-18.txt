@@ -1,0 +1,318 @@
+
+===== 18/11/2026 10:51 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Hoy (18/11) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 17/11.
+Jerarquia: 4855 empleados | supervisores: 14 | coordinadores: 6
+DW: 10,966 filas | 01/11/2026 a 17/11/2026 | Ventas Online 10,226 | Retroactivas 300 | empleados 158 | 7s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 17/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+
+--- control_calidad --verificar-ok: control_calidad.py --verificar-ok
+Control de calidad: OK -> el envío sale
+    -> codigo 0
+Remitente: gianmarcom@heymarco.com (cuenta del usuario, Power Automate)
+
+--- main --canal correo: main.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --canal correo --baja /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx --solo-completos --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+UZA  Producto fuera de SEGMENTOS (cuenta en vendidos, no en grupos): 4
+Lista de baja: 0 promotores excluidos (/home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx)
+  EXCLUIDO  265506  CORDOVA LERZUNDI JUAN ALBERTO  (sin correo en el DW)
+  EXCLUIDO  266028  ESPICHAN ROJAS ESTEBAN AUGUSTO  (sin correo en el DW)
+  EXCLUIDO  265080  GALVEZ MEJIA ABDEL ETIE  (cuota 0 o PDV sin cruce en CUOTA)
+  EXCLUIDO  265206  MACHUCA VILLALOBOS DURVY YOCANDI  (cuota 0 o PDV sin cruce en CUOTA)
+  EXCLUIDO  265978  MAMANI LAZARINOS JEANNET VANESSA  (sin correo en el DW)
+  EXCLUIDO  266031  MAR QUINTANILLA JOAQUIN SEBASTIAN  (sin correo en el DW)
+  EXCLUIDO  266030  MENDOZA ALIAGA JOHANA PAOLA  (sin correo en el DW)
+  EXCLUIDO  266032  NAVARRO MAYORGA HANS DANIEL  (sin correo en el DW)
+  EXCLUIDO  265867  PASTOR PAZ POOL EMILIO  (sin correo en el DW)
+  EXCLUIDO  265538  RIVAS VIENA MANUEL ANTONIO  (cuota 0 o PDV sin cruce en CUOTA)
+  EXCLUIDO  266033  ROSALES GÓMEZ DEIVITS ALEXIS  (sin correo en el DW)
+  EXCLUIDO  266034  SEDANO CHIROQUE SAMANTHA IVONNE  (sin correo en el DW, cuota 0 o PDV sin cruce en CUOTA)
+  EXCLUIDO  266071  SOLIS CASTELLO LEONARDO  (sin correo en el DW, cuota 0 o PDV sin cruce en CUOTA)
+  EXCLUIDO  265728  VALDERRAMA VASQUEZ JHOSSELIN BRIGGIET  (cuota 0 o PDV sin cruce en CUOTA)
+  EXCLUIDO  257494  VALERIO LEON CARMEN MARILYN  (fuera de alcance: RESELLER)
+Solo completos: 143 promotores
+Seguridad: modo=produccion | max=200 | canal=correo | remitente: gianmarcom@heymarco.com (cuenta del usuario, Power Automate)
+Outlook OK. Enviando 143 correos (Tu avance acumulado al 17/11 - Equipo Marco); registro en /home/runner/work/alerta-motorola/alerta-motorola/estado/data/gold/envios_correo/fecha=2026-11-17/envios.csv
+  OK       yojannaias@xper-marcomkt.com  
+  OK       rosaalarcon@xper-heymarco.com  
+  OK       danielasal@xper-heymarco.com  
+  OK       german.alvarez@xper-heymarco.com  
+  OK       henry.alvarez@xper-heymarco.com  
+  OK       athina.andia@xper-heymarco.com  
+  OK       fiorella.angeles@xper-heymarco.com  
+  OK       rodolfoa@xper-heymarco.com  
+  OK       cielobgon@xper-heymarco.com  
+  OK       amaliabravo@xper-heymarco.com  
+  OK       elycajusol@xper-heymarco.com  
+  OK       josecalle@xper-heymarco.com  
+  OK       inescdu@xper-heymarco.com  
+  OK       josecva@xper-heymarco.com  
+  OK       pedro.canches@xper-heymarco.com  
+  OK       pedrocarrasco@xper-heymarco.com  
+  OK       rodrigocarrenio@xper-heymarco.com  
+  OK       evelyn.carrion@xper-heymarco.com  
+  OK       adrianacce@xper-heymarco.com  
+  OK       dayannacastillo@xper-heymarco.com  
+  OK       rosy.castillo@xper-heymarco.com  
+  OK       jaime.celedonio@xper-heymarco.com  
+  OK       antonycl@xper-heymarco.com  
+  OK       jennyferchahuara@xper-heymarco.com  
+  OK       dante.changanaqui@xper-heymarco.com  
+  OK       silviachavez@xper-heymarco.com  
+  OK       ronald.chomba@xper-heymarco.com  
+  OK       luiscolchao@xper-heymarco.com  
+  OK       elar.conza@xper-heymarco.com  
+  OK       jorgecalv@xper-heymarco.com  
+  OK       kriss.cordova@xper-heymarco.com  
+  OK       jeancra@xper-heymarco.com  
+  OK       andersson.correa@xper-heymarco.com  
+  OK       myleidi.cruz@xper-heymarco.com  
+  OK       soilac@xper-heymarco.com  
+  OK       pedro.cumpa@xper-heymarco.com  
+  OK       amniletdiaz@xper-heymarco.com  
+  OK       danerydiaz@xper-heymarco.com  
+  OK       pedrodiaz@xper-heymarco.com  
+  OK       jefferson.echeverria@xper-heymarco.com  
+  OK       miguel.espinoza@xper-heymarco.com  
+  OK       giancarloespinoza@xper-heymarco.com  
+  OK       jessicaec@xper-heymarco.com  
+  OK       angelicaf@xper-heymarco.com  
+  OK       dianne.fernandez@xper-heymarco.com  
+  OK       adafur@xper-heymarco.com  
+  OK       alvaro.galecio@xper-heymarco.com  
+  OK       wendygamboa@xper-heymarco.com  
+  OK       bryan.garcia@xper-heymarco.com  
+  OK       maria.gonzales@xper-heymarco.com  
+  OK       nubiagonzales@xper-heymarco.com  
+  OK       mariaguevara@xper-heymarco.com  
+  OK       jeanguillen@xper-heymarco.com  
+  OK       akxel.guillen@xper-heymarco.com  
+  OK       alexisg@xper-heymarco.com  
+  OK       angelgutarra@xper-heymarco.com  
+  OK       ember.gutierrez@xper-heymarco.com  
+  OK       irlandagmamani@xper-heymarco.com  
+  OK       ronaldoh@xper-heymarco.com  
+  OK       eduardoh@xper-heymarco.com  
+  OK       juan.huaman@xper-heymarco.com  
+  OK       jesushv@xper-heymarco.com  
+  OK       marianela.inuma@xper-heymarco.com  
+  OK       davidjimenez@xper-heymarco.com  
+  OK       yairj@xper-heymarco.com  
+  OK       anthonyl@xper-heymarco.com  
+  OK       mayralv@xper-heymarco.com  
+  OK       ricardol@xper-heymarco.com  
+  OK       laura.lucano@xper-heymarco.com  
+  OK       valery.macalupu@xper-heymarco.com  
+  OK       carlosmc@xper-heymarco.com  
+  OK       jhanetm@xper-heymarco.com  
+  OK       luis.mechan@xper-heymarco.com  
+  OK       erickamelendez@xper-heymarco.com  
+  OK       eddinson.mendez@xper-heymarco.com  
+  OK       jasmin.monteza@xper-heymarco.com  
+  OK       jorgemt@xper-heymarco.com  
+  OK       geraldinnemoreno@xper-heymarco.com  
+  OK       nattaly.mori@xper-heymarco.com  
+  OK       pedro.mostajo@xper-heymarco.com  
+  OK       hildan@xper-heymarco.com  
+  OK       francon@xper-heymarco.com  
+  OK       katherinnca@xper-heymarco.com  
+  OK       franciscon@xper-heymarco.com  
+  OK       johanortega@xper-heymarco.com  
+  OK       jhordyospina@xper-heymarco.com  
+  OK       adrian.panduro@xper-heymarco.com  
+  OK       jazmin.pantoja@xper-heymarco.com  
+  OK       juan.paredes@xper-heymarco.com  
+  OK       juvenalpga@xper-heymarco.com  
+  OK       perezc@xper-heymarco.com  
+  OK       lizeth.perez@xper-heymarco.com  
+  OK       mayte.pinedo@xper-heymarco.com  
+  OK       juanp@xper-heymarco.com  
+  OK       denissepolo@xper-heymarco.com  
+  OK       jonaikerp@xper-heymarco.com  
+  OK       zaidap@xper-heymarco.com  
+  OK       jorge.ponce@xper-heymarco.com  
+  OK       gabriela.portugal@xper-heymarco.com  
+  OK       ricardoqcas@xper-heymarco.com  
+  OK       estephaniquispe@xper-heymarco.com  
+  OK       alejandra.quispe@xper-heymarco.com  
+  OK       henrryr@xper-heymarco.com  
+  OK       alfonsor@xper-heymarco.com  
+  OK       jasonrodriguez@xper-heymarco.com  
+  OK       yordi.rodriguez@xper-heymarco.com  
+  OK       roger.rojas@xper-heymarco.com  
+  OK       nickr@xper-marcomkt.com  
+  OK       carlosrojas@xper-heymarco.com  
+  OK       ingridrrengifo@xper-heymarco.com  
+  OK       fabianr@xper-heymarco.com  
+  OK       aaron.ruiz@xper-heymarco.com  
+  OK       lizrh@xper-heymarco.com  
+  OK       maria.ruiz@xper-heymarco.com  
+  OK       paulasaboya@xper-heymarco.com  
+  OK       elvisszuniga@xper-heymarco.com  
+  OK       angel.salazar@xper-heymarco.com  
+  OK       estefano.salazar@xper-heymarco.com  
+  OK       luis.sanchez@xper-heymarco.com  
+  OK       gustavosgo@xper-heymarco.com  
+  OK       patricia.sarabia@xper-heymarco.com  
+  OK       migubi.sena@xper-heymarco.com  
+  OK       alicias@xper-heymarco.com  
+  OK       anateran@xper-heymarco.com  
+  OK       kevint@xper-heymarco.com  
+  OK       georgeu@xper-heymarco.com  
+  OK       santiagou@xper-heymarco.com  
+  OK       angel.valentin@xper-heymarco.com  
+  OK       sebastian.valiente@xper-heymarco.com  
+  OK       leyla.valladares@xper-heymarco.com  
+  OK       nicolev@xper-heymarco.com  
+  OK       percy.ventura@xper-heymarco.com  
+  OK       abigail.ventura@xper-heymarco.com  
+  OK       yuryv@xper-heymarco.com  
+  OK       crisman.vilca@xper-heymarco.com  
+  OK       alexandravilchez@xper-heymarco.com  
+  OK       denisse.villegas@xper-heymarco.com  
+  OK       jhoswill.volcan@xper-heymarco.com  
+  OK       liamy@xper-heymarco.com  
+  OK       wilbery@xper-heymarco.com  
+  OK       charleszama@xper-heymarco.com  
+  OK       peterzambrano@xper-heymarco.com  
+  OK       davidzevallos@xper-heymarco.com  
+
+Listo. OK: 143 | Errores: 0 | Pendientes sin intentar: 0
+    -> codigo 0
+
+--- enviar_resumen_equipo: enviar_resumen_equipo.py --enviar --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Calculo: Alerta_calculo_2026-11-17.xlsx | corte 17/11/2026 | resumenes: 19 (14 supervisores, 5 coordinadores) | sin correo: 1 | CC: EBARZOLA@motorola.com
+Textos: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Resumen_equipos_2026-11-17.txt
+Excel: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Resumen_equipos_2026-11-17.xlsx
+  OK  supervisor CASO TAFUR LOURDES BEATRIZ -> lourdesc@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor CEVALLOS ZUMARAN PIERO AUGUSTO -> pierocz@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor CORTIJO TAPIA CRISTIAN ELOY -> cristianc@heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor DOMINGUEZ PAULINI RENZO HERBERT -> renzod@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor HEREDIA ORTIZ DE VILLATE ALVARO VICENTE -> alvaroho@heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor LUCAS VELA LAUREN LAVINA -> laurenluc@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor MOSCOSO LA ROSA CHRISTIAN SALOMON -> christianm@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor NONAJULCA BERNAL DAYANA ARACELY -> dayananb@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor ORDINOLA CORDOVA MANUEL HUMBERTO -> mahuelo@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor RAMOS SUAREZ GERMAN PAUL -> german.ramos@heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor SEQUERA PEREZ JORDAN JESUS -> jordans@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor SILVA PALOMINO DIANA MARISOL -> dianaspa@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor VARGAS VILLAGOMEZ SANDRA ZELENA -> sandravv@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  supervisor YACILA RANILLA ANGEL GUSTAVO -> angelyacila@xper-heymarco.com cc EBARZOLA@motorola.com
+  OK  coordinador ENCISO ENRIQUEZ OSCAR ANGELO -> oscare@heymarco.com cc EBARZOLA@motorola.com
+  OK  coordinador GUERRERO PERALES PEPE ANTONIO -> pepeg@heymarco.com cc EBARZOLA@motorola.com
+  OK  coordinador MAYTA BARRAGAN ELIZABETH ANDREA -> elizabethm@heymarco.com cc EBARZOLA@motorola.com
+  SIN CORREO  coordinador MIRANDA BOGADO ROCIO NAZARENA
+  OK  coordinador SAAVEDRA SAMANIEGO LUZ MARLENNY -> luzs@heymarco.com cc EBARZOLA@motorola.com
+Registro: /home/runner/work/alerta-motorola/alerta-motorola/estado/data/logs/envios_resumen_2026-11-17.csv
+Enviados: 18 de 18
+    -> codigo 0
+
+--- resumen_coordinador_supervisor: resumen_coordinador_supervisor.py --enviar --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Resumen por Coordinador al 17/11
+
+                    Coordinador  Promotores  Cuota  Vendido Avance  Cuota Premium  Vendido Premium Avance Premium  Cuota Ultra Premium  Vendido Ultra Premium Avance Ultra
+Saavedra Samaniego Luz Marlenny          27   7003     3530    50%           1925              839            44%                  118                      6           5%
+Mayta Barragan Elizabeth Andrea          32   8446     3348    40%           1493              660            44%                  119                     10           8%
+   Enciso Enriquez Oscar Angelo          38   5430     2195    40%            919              314            34%                   32                      4          12%
+  Guerrero Perales Pepe Antonio          28   3980     1516    38%            832              326            39%                   17                      0           0%
+  Miranda Bogado Rocio Nazarena          26   3322     1427    43%            718              256            36%                   32                      6          19%
+                          TOTAL         151  28181    12016    43%           5887             2395            41%                  318                     26           8%
+Enviado a claudioct@heymarco.com (cc EBARZOLA@motorola.com; petercue@heymarco.com; gianmarcom@heymarco.com): OK
+[stderr] /home/runner/work/alerta-motorola/alerta-motorola/resumen_coordinador_supervisor.py:33: Pandas4Warning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. The existing dtype int64 cannot hold the value being set, so the result has dtype object. Cast the object to object before this operation to retain the current behavior.
+  tot["responsable"] = "TOTAL"
+/home/runner/work/alerta-motorola/alerta-motorola/resumen_coordinador_supervisor.py:33: Pandas4Warning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. The existing dtype int64 cannot hold the value being set, so the result has dtype object. Cast the object to object before this operation to retain the current behavior.
+  tot["responsable"] = "TOTAL"
+    -> codigo 0
+
+--- resumen_envio (al usuario): resumen_envio.py --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Marcha blanca - corte 17/11/2026 - 18/11 11:01
+
+PROMOTORES (158 en el calculo)
+- Enviados: 143
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 10
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 5
+- Listos pero aun no enviados: 0
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 18
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Cordova Lerzundi Juan Alberto | PLAZA VEA CENTRO CIVICO
+- Espichan Rojas Esteban Augusto | CAC PLAZA LIMA SUR CLARO
+- Mamani Lazarinos Jeannet Vanessa | NEXXO REAL PLAZA JULIACA MOVISTAR
+- Mar Quintanilla Joaquin Sebastian | CAC REAL PLAZA CUSCO CLARO
+- Mendoza Aliaga Johana Paola | TOTTUS MALL PLAZA TRUJILLO
+- Navarro Mayorga Hans Daniel | PLAZA VEA AREQUIPA LA MARINA
+- Pastor Paz Pool Emilio | TOTTUS MALL AVENTURA PORONGOCHE
+- Rosales Gómez Deivits Alexis | PLAZA VEA REAL PLAZA HUANCAYO
+- Sedano Chiroque Samantha Ivonne | SIC AYACUCHO JR ASAMBLEA MOVISTAR
+- Solis Castello Leonardo | SIC REAL PLAZA HUANUCO MOVISTAR
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 15 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor REBOTADO: 6
+- promotor SIN CORREO EN EL DW: 9
+
+Equipo Marco
+Control de calidad: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Control_calidad.xlsx | corte 17/11 vs 16/11 | alertas 24 | correos pendientes 15 | OK=OK
+
+Resumen enviado a gianmarcom@heymarco.com: OK
+    -> codigo 0
+fin 11:01 -> codigo 0
+
+===== 18/11/2026 17:43 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Hoy (18/11) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 17/11.
+Jerarquia: 4855 empleados | supervisores: 14 | coordinadores: 6
+DW: 10,966 filas | 01/11/2026 a 17/11/2026 | Ventas Online 10,226 | Retroactivas 300 | empleados 158 | 7s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 17/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+YA SE ENVIO el corte 2026-11-17 (2026-11-18 11:01 codigos [0, 0, 0, 0]): no se repite. Fin.
+fin 17:44 -> codigo 0
+
+===== 18/11/2026 18:04 corrida.py envio | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[0] Asegurar el calculo del dia (si la corrida diurna ya lo hizo, el DW dice SIN CAMBIOS y sigue)
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Hoy (18/11) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 17/11.
+Jerarquia: 4855 empleados | supervisores: 14 | coordinadores: 6
+DW: 10,966 filas | 01/11/2026 a 17/11/2026 | Ventas Online 10,226 | Retroactivas 300 | empleados 158 | 4s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 17/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+YA SE ENVIO el corte 2026-11-17 (2026-11-18 11:01 codigos [0, 0, 0, 0]): no se repite. Fin.
+fin 18:04 -> codigo 0

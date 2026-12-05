@@ -1,0 +1,35 @@
+Marcha blanca - corte 22/11/2026 - 23/11 12:23
+
+PROMOTORES (161 en el calculo)
+- Enviados: 153
+- Rebotados (correo no existe o buzon lleno): 0
+- Con error de envio: 0
+- Sin correo en el DW: 3
+- Correo repetido con otro promotor: 0
+- Sin cuota / fuera de alcance: 1
+- Listos pero aun no enviados: 4
+
+EQUIPOS (supervisores y coordinadores)
+- Enviados: 18
+- Rebotados: 0
+- Con error o sin correo: 0
+
+Sin correo en el DW:
+- Espichan Rojas Esteban Augusto | CAC PLAZA LIMA SUR CLARO
+- Melgar Figueroa Job | OECHSLE REAL PLAZA CUSCO
+- Ripas Huamancha Maribel Rocio | TPF OPEN PLAZA ANGAMOS ENTEL
+
+Listos pero aun no enviados:
+- Aguilar Sosa Yojanna Ivonne
+- Cordova Lerzundi Juan Alberto
+- Polanco Atamacio Juan Anthony
+- Rojas Jimenez Nick Brayan
+
+CORREOS PENDIENTES DE MANTENIMIENTO: 10 (lista fija: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Pendientes_correo.xlsx)
+- promotor NO ESTA EN LA LISTA: 1
+- promotor NO MARCA EN MOTOTALK: 2
+- promotor REBOTADO: 4
+- promotor SIN CORREO: 2
+- promotor SIN CORREO + NO MARCA EN MOTOTALK: 1
+
+Equipo Marco

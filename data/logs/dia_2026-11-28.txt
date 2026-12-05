@@ -1,0 +1,81 @@
+
+===== 28/11/2026 07:50 corrida.py dia | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Hoy (28/11) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 27/11.
+Jerarquia: 4860 empleados | supervisores: 14 | coordinadores: 6
+DW: 17,536 filas | 01/11/2026 a 27/11/2026 | Ventas Online 16,000 | Retroactivas 428 | empleados 165 | 8s
+Acumulado: 2026-10, 2026-11 -> mototalk_acumulado.parquet (41,520 filas; solo consulta)
+MOTOTALK actualizada: 17,536 filas en parquet (la hoja no se toca) | respaldo (sin respaldo: la maqueta no se escribe) | copia /home/runner/work/alerta-motorola/alerta-motorola/estado/data/raw/mototalk.parquet
+    -> codigo 0
+[2/3] Calculo
+
+--- main --solo-excel: main.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --plantilla avance_acumulado_v2 --solo-excel --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Corrida 28/11/2026 07:50 | args: --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --plantilla avance_acumulado_v2 --solo-excel --salida /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+Prorrateo: 20 promotor(es) con alta en el mes | comision ajustada en S/ 680.56
+Maqueta: 165 promotores al 27/11/2026 | fijos con cuota: 163 | sin telefono: 67 | filas de CUOTA sin PDV en el diccionario: 18
+Ventas: CLARO por tienda hasta su ultima fecha reportada (max 15/11), ENTEL por tienda hasta su ultima fecha reportada (max 18/11), MOVISTAR por tienda hasta su ultima fecha reportada (max 08/11), RETAIL por tienda hasta su ultima fecha reportada (max 15/11); Mototalk para lo demas
+QA: DIA_ATIPICO: 7 promotor(es) | DUPLICADO_RETRO_ONLINE: 1 promotor(es) | ENCUESTA_ATIPICA: 8 promotor(es) | FECHA_FUERA_DE_RANGO: 160 promotor(es)
+Control de cobertura: REVISAR | diferencia promotores: 3 | PDV: 19
+Resumen mes acumulado: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Resumen_mes_acumulado.xlsx
+Excel de calculo: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-11-27.xlsx | listos: 98 de 165
+Version guardada: /home/runner/work/alerta-motorola/alerta-motorola/estado/data/calculos/fecha=2026-11-27/corrida=20261128_075057.parquet
+  NO CRUZA  PDV con ventas y sin cuota: 1175
+  NO CRUZA  VENTA_OPERADOR PDV sin DICCIONARIO PDVS: 796
+  NO CRUZA  VENTA_OPERADOR modelo fuera de SEGMENTOS (accesorio/otra marca): no cuenta: 16
+  NO CRUZA  Producto fuera de SEGMENTOS (cuenta en vendidos, no en grupos): 5
+  NO CRUZA  CUOTA sin PDV en DICCIONARIO PDVS: 1
+    -> codigo 0
+[2b] Control de calidad (Control_calidad.xlsx: variacion, ventas raras, correos, insights; celda OK)
+
+--- control_calidad: control_calidad.py
+Control de calidad: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Control_calidad.xlsx | corte 27/11 vs 26/11 | alertas 42 | correos pendientes 6 | OK=OK
+    -> codigo 0
+[3/3] El envio lo hace 'corrida.py envio' (11:00, lunes a sabado) con esta data, si el candado esta en OK.
+fin 07:50 -> codigo 0
+
+===== 28/11/2026 14:58 corrida.py dia | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Hoy (28/11) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 27/11.
+Jerarquia: 4860 empleados | supervisores: 14 | coordinadores: 6
+DW: 17,536 filas | 01/11/2026 a 27/11/2026 | Ventas Online 16,000 | Retroactivas 428 | empleados 165 | 14s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 27/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+fin 14:59 -> codigo 3
+
+===== 28/11/2026 16:23 corrida.py dia | nube=True | modo=real | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+[1/3] MOTOTALK desde el DW
+
+--- actualizar_mototalk: actualizar_mototalk.py --maqueta /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx --solo-parquet
+Hoy (28/11) aun no esta cerrado en el DW (0 encuestas): se toma hasta el 27/11.
+Jerarquia: 4860 empleados | supervisores: 14 | coordinadores: 6
+DW: 17,536 filas | 01/11/2026 a 27/11/2026 | Ventas Online 16,000 | Retroactivas 428 | empleados 165 | 16s
+SIN CAMBIOS: la hoja MOTOTALK ya tiene exactamente esta data (hasta el 27/11/2026). No se reescribe.
+    -> codigo 3
+Sin data nueva en el DW: no se recalcula ni se envia.
+fin 16:23 -> codigo 3

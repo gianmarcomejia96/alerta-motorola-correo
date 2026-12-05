@@ -1,0 +1,154 @@
+
+===== 31/10/2026 14:52 corrida.py lunes | nube=True | modo=PRUEBA | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+
+--- envio_lunes: envio_lunes.py
+
+===== 31/10/2026 14:52 envio del lunes  =====
+Corte del operador en la maqueta: 25/10/2026
+Ultimo envio del lunes: corte 25/10/2026
+SIN CORTE NUEVO DEL OPERADOR: no se envia nada. La tarea vuelve a mirar en 2 horas (hasta las 18:00).
+
+===== 31/10/2026 14:52 envio del lunes  =====
+Corte del operador en la maqueta: 25/10/2026
+Ultimo envio del lunes: corte 25/10/2026
+SIN CORTE NUEVO DEL OPERADOR: no se envia nada. La tarea vuelve a mirar en 2 horas (hasta las 18:00).
+    -> codigo 3
+fin 14:52 -> codigo 0
+
+===== 31/10/2026 14:54 corrida.py lunes | nube=True | modo=PRUEBA | motor=flow =====
+  DATA       /home/runner/work/alerta-motorola/alerta-motorola/estado/data
+  SALIDA     /home/runner/work/alerta-motorola/alerta-motorola/estado/salida
+  FUENTES    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes
+  MAQUETA    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/Maqueta_alertas_motorola_v2.xlsx
+  CORREOS    /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/correos.xlsx
+  BAJA       /home/runner/work/alerta-motorola/alerta-motorola/estado/fuentes/baja.xlsx
+  MOTOTALK   hoja de la maqueta
+
+--- envio_lunes: envio_lunes.py --forzar
+
+===== 31/10/2026 14:54 envio del lunes  =====
+Corte del operador en la maqueta: 25/10/2026
+Ultimo envio del lunes: corte 25/10/2026
+FORZADO (prueba): se manda aunque el corte ya se haya enviado; no se registra en el historial.
+Calculo: Alerta_calculo_2026-10-30.xlsx | corte operador 25/10/2026 -> SE ENVIA
+
+=== Variacion vs calculo anterior: comparar_calculos.py --antes /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-10-29.xlsx --despues /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-10-30.xlsx
+               993.98             391.42            65.0 cobertura: FIJO -> HALF (2 PDV, 2 con cuota) (CLARO CAC REAL PLAZA CUSCO CLARO | CLARO CAC REAL PLAZA JULIACA CLARO) | escala: S/ 1,000 -> S/ 1,500 (variable fija (CUOTA) | ponderado por cuota en 2 PDV) | grupos que empiezan a pagar (llegan al 70%): EDGE 70+ | +160 unidades
+ HUAYANCA VENEGAS JESUS ALEJANDRO  FIJO                 178                   183              1502.86                1868.75             365.89            24.3                                                                                                                                                                                                                  escala: S/ 1,600 -> S/ 1,950 (escala ENTEL 180-214) | +5 unidades
+       GUEVARA NEYRA MARIA ANDREA  FIJO                 100                   103               507.69                 813.99             306.30            60.3                                                                                                                                                                                                             grupos que empiezan a pagar (llegan al 70%): G67 - G MAX | +3 unidades
+   MENDEZ BARQUERO EDDINSON CLARK  FIJO                  69                    74                 0.00                 276.45             276.45             NaN                                                                                escala: S/ 500 -> S/ 700 (escala MOVISTAR 70-89) | cruza el 70% general (65.7% -> 70.5%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): EDGE 70 FUSION, G67 - G MAX | +5 unidades
+         COLCHAO LOAYZA LUIS SMIT  DUAL                 247                   260              1954.82                2218.89             264.07            13.5                                                                                                                                                                                                                 escala: S/ 2,250 -> S/ 2,500 (escala ENTEL 250-289) | +13 unidades
+   ORTEGA VILLANUEVA JOHAN ALFRET  DUAL                 247                   260              1954.82                2218.89             264.07            13.5                                                                                                                                                                                                                 escala: S/ 2,250 -> S/ 2,500 (escala ENTEL 250-289) | +13 unidades
+         DIAZ LOPEZ AMNILET PAOLA  FIJO                 107                   117               523.50                 742.33             218.83            41.8                                                                                                                                                                                                                   escala: S/ 900 -> S/ 1,250 (escala ENTEL 110-144) | +10 unidades
+     GUILLEN RAMIREZ ALEXIS KALIN  DUAL                 387                   404              2524.40                2733.93             209.53             8.3                                                                                                                                                                                                                 escala: S/ 2,850 -> S/ 3,000 (escala ENTEL 400-inf) | +17 unidades
+         ALARCON CONDORI ROSA LIZ  FIJO                 145                   155               804.87                1009.82             204.95            25.5                                                                                                                                                                                                              escala: S/ 1,300 -> S/ 1,500 (escala MOVISTAR 150-169) | +10 unidades
+               FERNANDEZ ANGELICA  FIJO                  87                   126                 0.00                 200.00             200.00             NaN                                                                                                                                                  cruza el 70% general (48.6% -> 70.4%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): G67 - G MAX | +39 unidades
+        MORI OYOLA NATTALY DENISS  HALF                 144                   156               448.16                 624.49             176.33            39.3                                                                                                                                                                                                                    grupos que empiezan a pagar (llegan al 70%): G47 | +12 unidades
+        RUIZ CASTRO AARON ELEAZAR  FIJO                  17                    20                 0.00                 166.94             166.94             NaN                                                                                                                                                 cruza el 70% general (63.0% -> 74.1%): empieza a cobrar | grupos que empiezan a pagar (llegan al 70%): EDGE 70+, G47 | +3 unidades
+    YARNOLD ESPINOZA LIAM STEPHEN CROSS                 791                   815              1976.41                2133.85             157.44             8.0                                                                                                                                                                                  escala: S/ 2,850 -> S/ 3,000 (escala ENTEL 400-inf | ponderado por cuota en 3 PDV) | +24 unidades
+PONCE LOSTAUNAU ESTEFANNY BRISSET  FIJO                  90                   100               180.00                 330.00             150.00            83.3                                                                                                                                                                                                         grupos que empiezan a pagar (llegan al 70%): EDGE 70 FUSION | +10 unidades
+
+  -> codigo 0
+MODO PRUEBA: todo va solo a gianmarcom@heymarco.com
+
+=== Resumen ejecutivo (Nico, Claudio) [PRUEBA]: resumen_ejecutivo.py --a-correo gianmarcom@heymarco.com --calculo /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Alerta_calculo_2026-10-30.xlsx
+Avance Motorola al 30/10
+Total equipos: 21,165 de 25,807 (82%)
+Premium: 3,586 de 5,232 (69%)
+Ultra Premium: 128 de 331 (39%)
+Comisión acumulada de octubre al 30/10: S/ 78,429
+157 promotores con cuota.
+
+Equipo Marco
+Prueba a gianmarcom@heymarco.com: OK 
+
+  -> codigo 0
+
+=== Reporte Mototalk vs operador: reporte_mototalk_vs_operador.py
+Reporte: /home/runner/work/alerta-motorola/alerta-motorola/estado/salida/Mototalk_vs_operador_2026-10-30.xlsx | corte 30/10/2026 | DATOS: 38,160 filas
+Solo tiendas con promotor:
+operador  tiendas  operador_A  mototalk_B    dif  dif_%
+   CLARO       94      3661.0      3224.0 -437.0  -11.9
+   ENTEL       45      3919.0      3724.0 -195.0   -5.0
+MOVISTAR       42      1542.0      1353.0 -189.0  -12.3
+  RETAIL       50      3718.0      4168.0  450.0   12.1
+Tiendas con promotor con mas diferencia:
+operador                            tienda  operador_A  mototalk_B   dif
+  RETAIL           PLAZA VEA CENTRO CIVICO        37.0       443.0 406.0
+  RETAIL                   PLAZA VEA COMAS        94.0       205.0 111.0
+  RETAIL          RIPLEY MALL AVENTURA SJL        74.0       152.0  78.0
+  RETAIL                HIRAOKA MIRAFLORES        96.0       172.0  76.0
+  RETAIL    HIRAOKA SAN JUAN DE LURIGANCHO        84.0        34.0 -50.0
+MOVISTAR NEXXO OPEN PLAZA ANGAMOS MOVISTAR        55.0         8.0 -47.0
+  RETAIL   TOTTUS MALL AVENTURA PORONGOCHE        87.0        48.0 -39.0
+MOVISTAR   NEXXO PLAZA LIMA NORTE MOVISTAR       133.0        95.0 -38.0
+  RETAIL     PLAZA VEA REAL PLAZA CHICLAYO        72.0        35.0 -37.0
+   CLARO    DELIMA MALL AVENTURA SJL CLARO        35.0         0.0 -35.0
+  RETAIL           PLAZA VEA INDEPENDENCIA        78.0        44.0 -34.0
+   CLARO  MAHADI MEGAPLAZA CAJAMARCA CLARO        37.0         4.0 -33.0
+
+  -> codigo 0
+
+=== Correo Mototalk vs operador (INTERNO, al usuario): correo_mototalk_vs_operador.py --a gianmarcom@heymarco.com
+Operador  Tiendas  Operador (A)  Mototalk (B)  Diferencia B-A  Dif %
+   CLARO       94          3661          3224            -437  -11.9
+   ENTEL       45          3919          3724            -195   -5.0
+MOVISTAR       42          1542          1353            -189  -12.3
+  RETAIL       50          3718          4168             450   12.1
+   TOTAL      231         12840         12469            -371   -2.9
+
+       Semana  Operador (A)  Mototalk (B)  Diferencia B-A  Dif %
+28/09 a 04/10          2075          1781            -294  -14.2
+05/10 a 11/10          3506          3353            -153   -4.4
+12/10 a 18/10          3711          3687             -24   -0.6
+19/10 a 25/10          3548          3648             100    2.8
+
+                          Promotor Operador                            Tienda  Operador tienda (A)  Mototalk del promotor (B)  Diferencia B-A
+          Pomiano Ayala Zaida Jade   RETAIL          RIPLEY MALL AVENTURA SJL                   74                        152              78
+    Santander Godoy Gustavo Moises   RETAIL                HIRAOKA MIRAFLORES                   96                        172              76
+                  Cedano Rios Andy   RETAIL    HIRAOKA SAN JUAN DE LURIGANCHO                   84                         34             -50
+         Rojas Jimenez Nick Brayan MOVISTAR NEXXO OPEN PLAZA ANGAMOS MOVISTAR                   55                          8             -47
+                Fernandez Angelica   RETAIL   TOTTUS MALL AVENTURA PORONGOCHE                   87                         48             -39
+          Alarcon Condori Rosa Liz MOVISTAR   NEXXO PLAZA LIMA NORTE MOVISTAR                  133                         95             -38
+       Chomba Zamora Ronald Andres    CLARO  MAHADI MEGAPLAZA CAJAMARCA CLARO                   37                          4             -33
+Maldonado Cabosmalon Carlos Daniel   RETAIL        TOTTUS MALL PLAZA TRUJILLO                  111                         78             -33
+     Polanco Atamacio Juan Anthony   RETAIL               TOTTUS MALL DEL SUR                   53                         23             -30
+          Culqui Occ Soila Jheseña    CLARO        DELIMA PUENTE PIEDRA CLARO                   69                         41             -28
+     Diaz Rodriguez Pedro Ladislao   RETAIL        FALABELLA PLAZA LIMA NORTE                   79                        107              28
+   Llajaruna Valverde Mayra Adyani   RETAIL     FALABELLA MALL PLAZA TRUJILLO                   50                         77              27
+
+Operador                          Tienda                                                                   Promotores  Operador (A)  Mototalk todos (B)  Diferencia B-A
+  RETAIL         PLAZA VEA CENTRO CIVICO               Castillo Chanta Lilian Maryorit, Cordova Lerzundi Juan Alberto            37                 443             406
+  RETAIL                 PLAZA VEA COMAS                 Castillo Quezada Dayanna Isabel, Sanchez Lazarte Luis Carlos            94                 205             111
+  RETAIL   PLAZA VEA REAL PLAZA CHICLAYO                         Bravo Samame Amalia Melina, Mechan Perez Luis Adrian            72                  35             -37
+  RETAIL         PLAZA VEA INDEPENDENCIA                 Castillo Quezada Dayanna Isabel, Sanchez Lazarte Luis Carlos            78                  44             -34
+   CLARO   DELIMA MALL PLAZA COMAS CLARO                       Cornejo Ruiz Victor Manuel, Ventura Silva Abigail Ruth            45                  18             -27
+   ENTEL  ISLA REAL PLAZA HUANCAYO ENTEL Caceres Obando Marx Roy, Cordova Larrea Kriss Favio, Vasquez Barboza Adriana            36                  11             -25
+MOVISTAR SALESLAND MALL DEL SUR MOVISTAR                Ponce Lostaunau Estefanny Brisset, Rivas Viena Manuel Antonio            71                  46             -25
+  RETAIL                RIPLEY MEGAPLAZA                         Rojas Jimenez Nick Brayan, Teran Solano Ana Milagros           106                 129              23
+
+ENVIADO a gianmarcom@heymarco.com cc  | log /home/runner/work/alerta-motorola/alerta-motorola/estado/data/logs/envios_varios_2026-10-31.csv
+
+  -> codigo 0
+
+Limpieza: 0 archivos viejos borrados
+
+Resultado: OK | variacion=0, ejecutivo=0, mototalk_operador=0
+
+===== 31/10/2026 14:54 envio del lunes  =====
+Corte del operador en la maqueta: 25/10/2026
+Ultimo envio del lunes: corte 25/10/2026
+FORZADO (prueba): se manda aunque el corte ya se haya enviado; no se registra en el historial.
+Calculo: Alerta_calculo_2026-10-30.xlsx | corte operador 25/10/2026 -> SE ENVIA
+MODO PRUEBA: todo va solo a gianmarcom@heymarco.com
+
+Resultado: OK | variacion=0, ejecutivo=0, mototalk_operador=0
+    -> codigo 0
+fin 14:54 -> codigo 0
